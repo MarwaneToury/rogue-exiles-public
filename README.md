@@ -8,15 +8,22 @@ Un auto-battler roguelike qui se joue dans le navigateur, entièrement à la sou
 
 ### ▶ [Jouer dans le navigateur](https://marwanetoury.github.io/rogue-exiles-public/)
 
-Version en ligne : 0.1.0-beta.4 (pre-release). Rien à installer. Le jeu se joue mieux dans Chrome, Edge ou Firefox, sur ordinateur, en plein écran (F11). Ta sauvegarde reste dans ton navigateur.
+Version en ligne : 0.1.0-beta.5 (pre-release). Rien à installer. Le jeu se joue mieux dans Chrome, Edge ou Firefox, sur ordinateur, en plein écran (F11). Ta sauvegarde reste dans ton navigateur.
 
-**Hors ligne :** télécharge `RoguesExiles-0.1.0-beta.4.zip` dans la [release](https://github.com/MarwaneToury/rogue-exiles-public/releases/tag/v0.1.0-beta.4), extrais tout le dossier, puis double-clique sur `Jouer.bat` (Windows). Le fichier `LISEZMOI.txt` de l'archive explique comment faire sur Mac et Linux. Cette version a sa propre sauvegarde, distincte de celle du jeu en ligne.
+**Hors ligne :** télécharge `RoguesExiles-0.1.0-beta.5.zip` dans la [release](https://github.com/MarwaneToury/rogue-exiles-public/releases/tag/v0.1.0-beta.5), extrais tout le dossier, puis double-clique sur `Jouer.bat` (Windows). Le fichier `LISEZMOI.txt` de l'archive explique comment faire sur Mac et Linux. Cette version a sa propre sauvegarde, distincte de celle du jeu en ligne.
 
 ## Donner ton avis
 
 Après quelques runs, ouvre les Paramètres (l'engrenage en bas à droite, ou Échap), clique sur « Copier les stats », puis colle le texte dans un message. Il contient le détail de tes runs terminées : tes choix, tes combats et ton build.
 
 ## Notes de version
+
+### 0.1.0-beta.5 (pre-release)
+
+- Chaque étage a au moins une Planque sur chaque chemin avant le Trésor du milieu, avec un peu moins de Rencontres.
+- Malus des objets nettement allégés ; quelques-uns coûtent de l'armure.
+- L'étage s'affiche avec le total pendant la run (« Étage 2/5 »).
+- Une run en cours reprend sans être effacée.
 
 ### 0.1.0-beta.4 (pre-release)
 
