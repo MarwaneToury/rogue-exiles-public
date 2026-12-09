@@ -8,15 +8,19 @@ Un auto-battler roguelike qui se joue dans le navigateur, entièrement à la sou
 
 ### ▶ [Jouer dans le navigateur](https://marwanetoury.github.io/rogue-exiles-public/)
 
-Version en ligne : 0.1.0-beta.1 (pre-release). Rien à installer. Le jeu se joue mieux dans Chrome, Edge ou Firefox, sur ordinateur, en plein écran (F11). Ta sauvegarde reste dans ton navigateur.
+Version en ligne : 0.1.0-beta.2 (pre-release). Rien à installer. Le jeu se joue mieux dans Chrome, Edge ou Firefox, sur ordinateur, en plein écran (F11). Ta sauvegarde reste dans ton navigateur.
 
-**Hors ligne :** télécharge `RoguesExiles-0.1.0-beta.1.zip` dans la [release](https://github.com/MarwaneToury/rogue-exiles-public/releases/tag/v0.1.0-beta.1), extrais tout le dossier, puis double-clique sur `Jouer.bat` (Windows). Le fichier `LISEZMOI.txt` de l'archive explique comment faire sur Mac et Linux. Cette version a sa propre sauvegarde, distincte de celle du jeu en ligne.
+**Hors ligne :** télécharge `RoguesExiles-0.1.0-beta.2.zip` dans la [release](https://github.com/MarwaneToury/rogue-exiles-public/releases/tag/v0.1.0-beta.2), extrais tout le dossier, puis double-clique sur `Jouer.bat` (Windows). Le fichier `LISEZMOI.txt` de l'archive explique comment faire sur Mac et Linux. Cette version a sa propre sauvegarde, distincte de celle du jeu en ligne.
 
 ## Donner ton avis
 
 Après quelques runs, ouvre les Paramètres (l'engrenage en bas à droite, ou Échap), clique sur « Copier les stats », puis colle le texte dans un message. Il contient le détail de tes runs terminées : tes choix, tes combats et ton build.
 
 ## Notes de version
+
+### 0.1.0-beta.2 (pre-release)
+
+- Correctif : sous Firefox et les navigateurs qui en dérivent (Zen, LibreWolf…), le jeu se figeait en entrant dans un combat juste après le précédent.
 
 ### 0.1.0-beta.1 (pre-release)
 
