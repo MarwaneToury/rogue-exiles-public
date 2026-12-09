@@ -1,0 +1,38 @@
+# Met en ligne le jeu de la dernière release (pre-releases comprises) sur GitHub Pages.
+# Le dépôt ne contient aucun fichier du jeu : on publie le dossier jeu/ du zip joint à la release.
+name: Jeu en ligne
+
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Récupérer le zip de la dernière release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          tag=$(gh release list -R "$GITHUB_REPOSITORY" --limit 1 --json tagName --jq '.[0].tagName')
+          gh release download "$tag" -R "$GITHUB_REPOSITORY" --pattern '*.zip' --dir dl
+          unzip -q dl/*.zip -d dl
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dl/RoguesExiles/jeu
+      - id: deployment
+        uses: actions/deploy-pages@v4

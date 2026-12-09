@@ -6,13 +6,11 @@ Un auto-battler roguelike qui se joue dans le navigateur, entièrement à la sou
 
 > ⚠️ **Pre-release : version de test.** Le jeu n'est pas terminé. Il reste des bugs, l'équilibrage n'est pas fixé, et une version suivante pourra effacer ta sauvegarde.
 
-**Dernière version :** [0.1.0-beta.1 (pre-release)](https://github.com/MarwaneToury/rogue-exiles-public/releases/tag/v0.1.0-beta.1)
+### ▶ [Jouer dans le navigateur](https://marwanetoury.github.io/rogue-exiles-public/)
 
-1. Télécharge `RoguesExiles-0.1.0-beta.1.zip` dans la release, puis extrais tout le dossier.
-2. Sous Windows, double-clique sur `Jouer.bat`. Le jeu s'ouvre dans ton navigateur. Garde la petite fenêtre noire ouverte pendant que tu joues.
-3. Sur Mac ou Linux, ouvre un terminal dans le dossier `jeu` et lance `python3 -m http.server 8765`, puis va sur http://localhost:8765/.
+Version en ligne : 0.1.0-beta.1 (pre-release). Rien à installer. Le jeu se joue mieux dans Chrome, Edge ou Firefox, sur ordinateur, en plein écran (F11). Ta sauvegarde reste dans ton navigateur.
 
-Le jeu se joue mieux dans Chrome, Edge ou Firefox, en plein écran (F11). Le fichier `LISEZMOI.txt` de l'archive explique tout ça en détail.
+**Hors ligne :** télécharge `RoguesExiles-0.1.0-beta.1.zip` dans la [release](https://github.com/MarwaneToury/rogue-exiles-public/releases/tag/v0.1.0-beta.1), extrais tout le dossier, puis double-clique sur `Jouer.bat` (Windows). Le fichier `LISEZMOI.txt` de l'archive explique comment faire sur Mac et Linux. Cette version a sa propre sauvegarde, distincte de celle du jeu en ligne.
 
 ## Donner ton avis
 
