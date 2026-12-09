@@ -8,15 +8,22 @@ Un auto-battler roguelike qui se joue dans le navigateur, entièrement à la sou
 
 ### ▶ [Jouer dans le navigateur](https://marwanetoury.github.io/rogue-exiles-public/)
 
-Version en ligne : 0.1.0-beta.5 (pre-release). Rien à installer. Le jeu se joue mieux dans Chrome, Edge ou Firefox, sur ordinateur, en plein écran (F11). Ta sauvegarde reste dans ton navigateur.
+Version en ligne : 0.1.0-beta.6 (pre-release). Rien à installer. Le jeu se joue mieux dans Chrome, Edge ou Firefox, sur ordinateur, en plein écran (F11). Ta sauvegarde reste dans ton navigateur.
 
-**Hors ligne :** télécharge `RoguesExiles-0.1.0-beta.5.zip` dans la [release](https://github.com/MarwaneToury/rogue-exiles-public/releases/tag/v0.1.0-beta.5), extrais tout le dossier, puis double-clique sur `Jouer.bat` (Windows). Le fichier `LISEZMOI.txt` de l'archive explique comment faire sur Mac et Linux. Cette version a sa propre sauvegarde, distincte de celle du jeu en ligne.
+**Hors ligne :** télécharge `RoguesExiles-0.1.0-beta.6.zip` dans la [release](https://github.com/MarwaneToury/rogue-exiles-public/releases/tag/v0.1.0-beta.6), extrais tout le dossier, puis double-clique sur `Jouer.bat` (Windows). Le fichier `LISEZMOI.txt` de l'archive explique comment faire sur Mac et Linux. Cette version a sa propre sauvegarde, distincte de celle du jeu en ligne.
 
 ## Donner ton avis
 
 Après quelques runs, ouvre les Paramètres (l'engrenage en bas à droite, ou Échap), clique sur « Copier les stats », puis colle le texte dans un message. Il contient le détail de tes runs terminées : tes choix, tes combats et ton build.
 
 ## Notes de version
+
+### 0.1.0-beta.6 (pre-release)
+
+- Compétences Légendaires : un passif « Au-delà » par Rogue, proposé à partir de 8 compétences de son type.
+- Lames dans le noir, nouvelle Technique de l'Insaisissable.
+- Contre-attaque : 80 % de chance de riposter avec une attaque critique. Esquive acrobatique : 2 % des PV max par esquive.
+- Une run en cours reprend sans être effacée.
 
 ### 0.1.0-beta.5 (pre-release)
 
