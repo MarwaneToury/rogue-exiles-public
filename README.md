@@ -8,15 +8,21 @@ Un auto-battler roguelike qui se joue dans le navigateur, entièrement à la sou
 
 ### ▶ [Jouer dans le navigateur](https://marwanetoury.github.io/rogue-exiles-public/)
 
-Version en ligne : 0.1.0-beta.3 (pre-release). Rien à installer. Le jeu se joue mieux dans Chrome, Edge ou Firefox, sur ordinateur, en plein écran (F11). Ta sauvegarde reste dans ton navigateur.
+Version en ligne : 0.1.0-beta.4 (pre-release). Rien à installer. Le jeu se joue mieux dans Chrome, Edge ou Firefox, sur ordinateur, en plein écran (F11). Ta sauvegarde reste dans ton navigateur.
 
-**Hors ligne :** télécharge `RoguesExiles-0.1.0-beta.3.zip` dans la [release](https://github.com/MarwaneToury/rogue-exiles-public/releases/tag/v0.1.0-beta.3), extrais tout le dossier, puis double-clique sur `Jouer.bat` (Windows). Le fichier `LISEZMOI.txt` de l'archive explique comment faire sur Mac et Linux. Cette version a sa propre sauvegarde, distincte de celle du jeu en ligne.
+**Hors ligne :** télécharge `RoguesExiles-0.1.0-beta.4.zip` dans la [release](https://github.com/MarwaneToury/rogue-exiles-public/releases/tag/v0.1.0-beta.4), extrais tout le dossier, puis double-clique sur `Jouer.bat` (Windows). Le fichier `LISEZMOI.txt` de l'archive explique comment faire sur Mac et Linux. Cette version a sa propre sauvegarde, distincte de celle du jeu en ligne.
 
 ## Donner ton avis
 
 Après quelques runs, ouvre les Paramètres (l'engrenage en bas à droite, ou Échap), clique sur « Copier les stats », puis colle le texte dans un message. Il contient le détail de tes runs terminées : tes choix, tes combats et ton build.
 
 ## Notes de version
+
+### 0.1.0-beta.4 (pre-release)
+
+- Remède amer (Apothicaire) : il boit une potion du jeu au hasard, sauf une potion déjà active. La Potion de soin rend 35 % des PV max, les autres donnent leur effet jusqu'à la fin du combat. Le rang raccourcit la recharge.
+- Peau de crapaud (Apothicaire) devient un Gonflement : pendant 4 s, les coups reçus ne font que la moitié de leurs dégâts, puis il recrache la réserve sur l'ennemi, en dégâts directs et en Poison.
+- Une run en cours reprend sans être effacée.
 
 ### 0.1.0-beta.3 (pre-release)
 
