@@ -8,15 +8,29 @@ Un auto-battler roguelike qui se joue dans le navigateur, entièrement à la sou
 
 ### ▶ [Jouer dans le navigateur](https://marwanetoury.github.io/rogue-exiles-public/)
 
-Version en ligne : 0.1.0-beta.12 (pre-release). Rien à installer. Le jeu se joue mieux dans Chrome, Edge ou Firefox, sur ordinateur, en plein écran (F11). Ta sauvegarde reste dans ton navigateur ; connecte-toi avec Discord (Paramètres, depuis le Repaire) pour la garder aussi sur ton compte et la retrouver sur un autre appareil.
+Version en ligne : 0.1.0-beta.13 (pre-release). Rien à installer. Le jeu se joue mieux dans Chrome, Edge ou Firefox, sur ordinateur, en plein écran (F11). Ta sauvegarde reste dans ton navigateur ; connecte-toi avec Discord (Paramètres, depuis le Repaire) pour la garder aussi sur ton compte et la retrouver sur un autre appareil.
 
-**Hors ligne :** télécharge `RoguesExiles-0.1.0-beta.12.zip` dans la [release](https://github.com/MarwaneToury/rogue-exiles-public/releases/tag/v0.1.0-beta.12), extrais tout le dossier, puis double-clique sur `Jouer.bat` (Windows). Le fichier `LISEZMOI.txt` de l'archive explique comment faire sur Mac et Linux. Cette version a sa propre sauvegarde, distincte de celle du jeu en ligne.
+**Hors ligne :** télécharge `RoguesExiles-0.1.0-beta.13.zip` dans la [release](https://github.com/MarwaneToury/rogue-exiles-public/releases/tag/v0.1.0-beta.13), extrais tout le dossier, puis double-clique sur `Jouer.bat` (Windows). Le fichier `LISEZMOI.txt` de l'archive explique comment faire sur Mac et Linux. Cette version a sa propre sauvegarde, distincte de celle du jeu en ligne.
 
 ## Donner ton avis
 
 Après quelques runs, envoie tes impressions dans un message : ce qui t'a plu, ce qui t'a gêné, les bugs rencontrés.
 
 ## Notes de version
+
+### 0.1.0-beta.13 (pre-release)
+
+- Compteur de dégâts à la place du journal de combat, entre les deux fiches : chaque source avec son icône, son nombre de déclenchements et ses dégâts. Trois onglets : Infligés, Subis et Divers (soins, esquives, armure, altérations posées). Au survol du Poison ou du Saignement, ce qui les a posés. Le bouton « Dégâts » l'affiche ou le cache.
+- Chrono du combat, en secondes, qui suit la vitesse choisie.
+- Bouton « Build » en combat (ou touche B) : ton build s'ouvre et le combat se met en pause.
+- Fin de combat sans fenêtre : gains, butin et « Continuer » sous la bannière Victoire ; cause de la défaite et « Voir le récap » sous la bannière Défaite.
+- Cartes d'étage plus larges et plus variées : 5 chemins au lieu de 4, jamais de passage obligé par une seule salle, des bifurcations qui proposent deux salles différentes, et une carte bien répartie sur l'écran.
+- Le Receleur a son portrait et ses répliques. Il propose 1 potion et 2 reliques (une Commune à 100 or, une Rare à 150 or).
+- Reliques : le Sceau du maître-voleur donne le passif d'un monstre ; le Miroir des Exilés renvoie à l'ennemi les 3 premières altérations de chaque combat ; la Fiole du chaos inflige une altération au hasard à chaque Technique ; la Lanterne du bourreau donne +40 % de tes dégâts de toutes sources ; le Boulet du geôlier marche aussi sur les Ralentis ; le Cœur d'airain agit toutes les 12 s.
+- Équilibrage : Frénésie (Écorcheur) donne +1/+2/+4 dégâts jusqu'à la fin du combat, cumulables (recharge 12/11/10 s) ; Lames (2) passe à +10 % de critique ; l'Écorcheur commence avec 2 d'armure, l'Insaisissable avec 18 % d'esquive, l'Apothicaire avec 280 PV.
+- Nouveau son des coups critiques, plus sourd.
+- Nouvelles icônes des salles de la carte et de la barre du butin ; panneau du Build plus lisible (Passifs en icônes, synergies sans défilement).
+- Écran de reprise : « Nouvelle run » à gauche, « Reprendre la run » à droite.
 
 ### 0.1.0-beta.12 (pre-release)
 
