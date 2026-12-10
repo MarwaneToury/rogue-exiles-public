@@ -8,15 +8,24 @@ Un auto-battler roguelike qui se joue dans le navigateur, entièrement à la sou
 
 ### ▶ [Jouer dans le navigateur](https://marwanetoury.github.io/rogue-exiles-public/)
 
-Version en ligne : 0.1.0-beta.15 (pre-release). Rien à installer. Le jeu se joue mieux dans Chrome, Edge ou Firefox, sur ordinateur, en plein écran (F11). Ta sauvegarde reste dans ton navigateur ; connecte-toi avec Discord (Paramètres, depuis le Repaire) pour la garder aussi sur ton compte et la retrouver sur un autre appareil.
+Version en ligne : 0.1.0-beta.16 (pre-release). Rien à installer. Le jeu se joue mieux dans Chrome, Edge ou Firefox, sur ordinateur, en plein écran (F11). Ta sauvegarde reste dans ton navigateur ; connecte-toi avec Discord (Paramètres, depuis le Repaire) pour la garder aussi sur ton compte et la retrouver sur un autre appareil.
 
-**Hors ligne :** télécharge `RoguesExiles-0.1.0-beta.15.zip` dans la [release](https://github.com/MarwaneToury/rogue-exiles-public/releases/tag/v0.1.0-beta.15), extrais tout le dossier, puis double-clique sur `Jouer.bat` (Windows). Le fichier `LISEZMOI.txt` de l'archive explique comment faire sur Mac et Linux. Cette version a sa propre sauvegarde, distincte de celle du jeu en ligne.
+**Hors ligne :** télécharge `RoguesExiles-0.1.0-beta.16.zip` dans la [release](https://github.com/MarwaneToury/rogue-exiles-public/releases/tag/v0.1.0-beta.16), extrais tout le dossier, puis double-clique sur `Jouer.bat` (Windows). Le fichier `LISEZMOI.txt` de l'archive explique comment faire sur Mac et Linux. Cette version a sa propre sauvegarde, distincte de celle du jeu en ligne.
 
 ## Donner ton avis
 
 Après quelques runs, envoie tes impressions dans un message : ce qui t'a plu, ce qui t'a gêné, les bugs rencontrés.
 
 ## Notes de version
+
+### 0.1.0-beta.16 (pre-release)
+
+- Écorcheur : nouveau Passif Légendaire de Venin, Au-delà de la fièvre. +5 % de vitesse d’attaque ; chaque fois que le Poison de la cible franchit 10, 20, 30… cumuls, il entre en fièvre : +10 % de vitesse d’attaque par compétence de Venin au-delà de 8, pendant 3 s. Au-delà du plafond lui est aussi proposé.
+- Nouveau Passif de Lames, Aguerri (Commune) : tous les 6 coups qui touchent, +1 dégât jusqu’à la fin du combat.
+- Frénésie (Écorcheur) redevient une hausse de vitesse d’attaque : +20/+25/+30 % pendant 4 s, recharge 13/12/11 s.
+- Remède amer (Apothicaire) : la potion qu’il fait boire apparaît dans ta fiche pendant le combat.
+- Les Techniques sont carrées, les Passifs ronds : dans le Carnet, le Build et à la montée de niveau. Les icônes des Passifs sont refaites pour le rond.
+- Repaire : l’œil des cierges de corruption s’ouvre davantage dès le premier niveau, et son blanc jaunit à mesure que la corruption monte.
 
 ### 0.1.0-beta.15 (pre-release)
 
