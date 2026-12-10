@@ -8,15 +8,27 @@ Un auto-battler roguelike qui se joue dans le navigateur, entièrement à la sou
 
 ### ▶ [Jouer dans le navigateur](https://marwanetoury.github.io/rogue-exiles-public/)
 
-Version en ligne : 0.1.0-beta.11 (pre-release). Rien à installer. Le jeu se joue mieux dans Chrome, Edge ou Firefox, sur ordinateur, en plein écran (F11). Ta sauvegarde reste dans ton navigateur.
+Version en ligne : 0.1.0-beta.12 (pre-release). Rien à installer. Le jeu se joue mieux dans Chrome, Edge ou Firefox, sur ordinateur, en plein écran (F11). Ta sauvegarde reste dans ton navigateur ; connecte-toi avec Discord (Paramètres, depuis le Repaire) pour la garder aussi sur ton compte et la retrouver sur un autre appareil.
 
-**Hors ligne :** télécharge `RoguesExiles-0.1.0-beta.11.zip` dans la [release](https://github.com/MarwaneToury/rogue-exiles-public/releases/tag/v0.1.0-beta.11), extrais tout le dossier, puis double-clique sur `Jouer.bat` (Windows). Le fichier `LISEZMOI.txt` de l'archive explique comment faire sur Mac et Linux. Cette version a sa propre sauvegarde, distincte de celle du jeu en ligne.
+**Hors ligne :** télécharge `RoguesExiles-0.1.0-beta.12.zip` dans la [release](https://github.com/MarwaneToury/rogue-exiles-public/releases/tag/v0.1.0-beta.12), extrais tout le dossier, puis double-clique sur `Jouer.bat` (Windows). Le fichier `LISEZMOI.txt` de l'archive explique comment faire sur Mac et Linux. Cette version a sa propre sauvegarde, distincte de celle du jeu en ligne.
 
 ## Donner ton avis
 
-Après quelques runs, ouvre les Paramètres (l'engrenage en bas à droite, ou Échap), clique sur « Copier les stats », puis colle le texte dans un message. Il contient le détail de tes runs terminées : tes choix, tes combats et ton build.
+Après quelques runs, envoie tes impressions dans un message : ce qui t'a plu, ce qui t'a gêné, les bugs rencontrés.
 
 ## Notes de version
+
+### 0.1.0-beta.12 (pre-release)
+
+- Connexion avec Discord (Paramètres, depuis le Repaire) : ta progression et ta run en cours te suivent d'un appareil à l'autre. Si ton navigateur et ton compte ont chacun avancé de leur côté, le jeu te montre les deux et tu choisis celle que tu gardes.
+- Les mécaniques des monstres deviennent des passifs : une ligne chacun dans la fiche du combat, et une case sous le monstre qui s'allume quand il agit.
+- À la première rencontre d'un monstre, ses passifs te sont présentés, puis expliqués la première fois qu'ils agissent. Réglage « Revoir les présentations » dans les Paramètres.
+- Bestiaire dans le Carnet du Receleur : chaque monstre affronté, avec ses passifs.
+- Fiches de combat plus lisibles : Critique et Dégâts critiques séparés, plus de PV max (déjà sur la barre de vie).
+- Plein écran dans les Paramètres (« Affichage »).
+- Des piliers décorés dans les bandes sur les côtés, quand la fenêtre est plus large que le jeu.
+- « Copier les stats » est retiré des Paramètres.
+- En anglais, le Roi-Liche s'appelle The Lich King.
 
 ### 0.1.0-beta.11 (pre-release)
 
