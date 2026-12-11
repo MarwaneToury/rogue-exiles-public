@@ -8,15 +8,26 @@ Un auto-battler roguelike qui se joue dans le navigateur, entièrement à la sou
 
 ### ▶ [Jouer dans le navigateur](https://marwanetoury.github.io/rogue-exiles-public/)
 
-Version en ligne : 0.1.0-beta.17 (pre-release). Rien à installer. Le jeu se joue mieux dans Chrome, Edge ou Firefox, sur ordinateur, en plein écran (F11). Ta sauvegarde reste dans ton navigateur ; connecte-toi avec Discord (Paramètres, depuis le Repaire) pour la garder aussi sur ton compte et la retrouver sur un autre appareil.
+Version en ligne : 0.1.0-beta.18 (pre-release). Rien à installer. Le jeu se joue mieux dans Chrome, Edge ou Firefox, sur ordinateur, en plein écran (F11). Ta sauvegarde reste dans ton navigateur ; connecte-toi avec Discord (Paramètres, depuis le Repaire) pour la garder aussi sur ton compte et la retrouver sur un autre appareil.
 
-**Hors ligne :** télécharge `RoguesExiles-0.1.0-beta.17.zip` dans la [release](https://github.com/MarwaneToury/rogue-exiles-public/releases/tag/v0.1.0-beta.17), extrais tout le dossier, puis double-clique sur `Jouer.bat` (Windows). Le fichier `LISEZMOI.txt` de l'archive explique comment faire sur Mac et Linux. Cette version a sa propre sauvegarde, distincte de celle du jeu en ligne.
+**Hors ligne :** télécharge `RoguesExiles-0.1.0-beta.18.zip` dans la [release](https://github.com/MarwaneToury/rogue-exiles-public/releases/tag/v0.1.0-beta.18), extrais tout le dossier, puis double-clique sur `Jouer.bat` (Windows). Le fichier `LISEZMOI.txt` de l'archive explique comment faire sur Mac et Linux. Cette version a sa propre sauvegarde, distincte de celle du jeu en ligne.
 
 ## Donner ton avis
 
 Après quelques runs, envoie tes impressions dans un message : ce qui t'a plu, ce qui t'a gêné, les bugs rencontrés.
 
 ## Notes de version
+
+### 0.1.0-beta.18 (pre-release)
+
+- Insaisissable : trois nouveaux Passifs Légendaires. Au-delà de l’éclipse (Ombre) : +5 % d’esquive ; toutes les 12 s, pendant 1 s plus 0,5 s par compétence d’Ombre au-delà de 8, tous tes coups sont des Embuscades et toutes les attaques ennemies sont esquivées. Au-delà de la volée (Lames) : +5 % de critique ; chaque Embuscade lance 1 dague par compétence de Lames au-delà de 8, à 40 % des dégâts. Au-delà du cocktail (Venin) : +20 PV max ; ton Poison inflige +10 % de dégâts par altération différente sur la cible, par compétence de Venin au-delà de 8.
+- Au-delà du plafond est réservé à l’Écorcheur.
+- Écorcheur : Au-delà du sang est refait. +30 PV max ; +0,3 % de dégâts par % de PV perdu, par compétence de Lames au-delà de 8 ; tes Saignements te rendent 5 % de leurs dégâts en PV.
+- Perfide : Double peine ne déclenche plus qu’une Rupture.
+- Exécuteur de l’ombre : dégâts ramenés à 0,5 % des PV max (au lieu de 3 %).
+- Dans l’offre de compétences, un Au-delà arrive en vortex : la lumière de la fenêtre est aspirée en une boule qui s’ouvre en carte. Le prendre joue l’éveil du Rogue, mis en scène selon son type.
+- En combat, les Au-delà ont leurs animations : dagues de la volée, dissolution en vapeur, fioles de l’incision, gouttes du cocktail, silhouettes rouges du sang, âmes du pardon. Plus tu as de compétences au-delà de 8, plus l’effet est grand.
+- Nouvelles icônes pour les Au-delà ; animation d’Aguerri.
 
 ### 0.1.0-beta.17 (pre-release)
 
