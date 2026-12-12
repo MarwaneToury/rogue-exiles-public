@@ -1,4 +1,4 @@
-# Rogues Exiles
+# Rogue Exiles
 
 Un auto-battler roguelike qui se joue dans le navigateur, entièrement à la souris. Tu incarnes un des quatre Rogues et tu pilles un donjon de cinq étages au fil de combats automatiques en 1 contre 1. Tu choisis ton chemin, tes compétences, tes objets et tes reliques, puis tu décides : ressortir vivant avec le butin, ou descendre plus bas.
 
@@ -8,15 +8,40 @@ Un auto-battler roguelike qui se joue dans le navigateur, entièrement à la sou
 
 ### ▶ [Jouer dans le navigateur](https://marwanetoury.github.io/rogue-exiles-public/)
 
-Version en ligne : 0.1.0-beta.18 (pre-release). Rien à installer. Le jeu se joue mieux dans Chrome, Edge ou Firefox, sur ordinateur, en plein écran (F11). Ta sauvegarde reste dans ton navigateur ; connecte-toi avec Discord (Paramètres, depuis le Repaire) pour la garder aussi sur ton compte et la retrouver sur un autre appareil.
+Version en ligne : 0.1.0-beta.19 (pre-release). Rien à installer. Le jeu se joue mieux dans Chrome, Edge ou Firefox, sur ordinateur, en plein écran (F11). Ta sauvegarde reste dans ton navigateur ; connecte-toi avec Discord (Paramètres, depuis le Repaire) pour la garder aussi sur ton compte et la retrouver sur un autre appareil.
 
-**Hors ligne :** télécharge `RoguesExiles-0.1.0-beta.18.zip` dans la [release](https://github.com/MarwaneToury/rogue-exiles-public/releases/tag/v0.1.0-beta.18), extrais tout le dossier, puis double-clique sur `Jouer.bat` (Windows). Le fichier `LISEZMOI.txt` de l'archive explique comment faire sur Mac et Linux. Cette version a sa propre sauvegarde, distincte de celle du jeu en ligne.
+**Hors ligne :** télécharge `RogueExiles-0.1.0-beta.19.zip` dans la [release](https://github.com/MarwaneToury/rogue-exiles-public/releases/tag/v0.1.0-beta.19), extrais tout le dossier, puis double-clique sur `Jouer.bat` (Windows). Le fichier `LISEZMOI.txt` de l'archive explique comment faire sur Mac et Linux. Cette version a sa propre sauvegarde, distincte de celle du jeu en ligne.
 
 ## Donner ton avis
 
 Après quelques runs, envoie tes impressions dans un message : ce qui t'a plu, ce qui t'a gêné, les bugs rencontrés.
 
 ## Notes de version
+
+### 0.1.0-beta.19 (pre-release)
+
+- Le jeu s'appelle désormais Rogue Exiles.
+- Corruption refaite : dix paliers à thème, chacun avec ses malus. 1 La carapace (Cuir épais, Cuirasse), 2 La brume (Planques froides, L'antichambre, Receleur méfiant), 3 La marque (Élites marquées, Bêtes marquées), 4 La horde (Donjon peuplé, Frénésie), 5 Les crocs (Crocs aiguisés, Premier sang), 6 Le gardien (Rage du gardien, Le sablier), 7 Le rituel (Rituels accélérés, Sang noir), 8 La faim (Disette, Coffres affamés), 9 La couronne (le boss du dernier étage porte 5 modificateurs d'élite), 10 Maurice.
+- Chaque malus dit à partir de quel étage il agit, et Cuir épais grandit à chaque niveau. En haute corruption, les morts se répartissent sur tout le donjon au lieu de se jouer aux deux premiers étages.
+- Chaque boss battu rend 20 % des PV max.
+- Les bonus de même nature s'additionnent au lieu de se multiplier : vitesse d'attaque, dégâts, Poison, Saignement, Ruptures, dégâts directs et % de stats. Soins réduits vaut toujours −25 % de soins.
+- La Mère-Rats se bat seule : à 75, 50 et 25 % de ses PV, elle s'enfouit 2 s puis jaillit sous toi et mord 3 fois en Embuscade.
+- Élites : n'importe quel monstre normal du jeu, mis à l'échelle de l'étage. Une Élite rapporte 15 XP, 10 à 15 or et un trésor une fois sur quatre ; sa relique Épique reste.
+- Gardien d'Airain : 750 PV et 9 à 12 de dégâts. Golem de cristal : son Prisme te renvoie 1 % de tes PV max à chaque coup et t'étourdit 0,3 s.
+- Insaisissable : 260 PV, 5 à 6 de dégâts. Ses Techniques sont un peu renforcées (recharges plus courtes, Coup dans le dos plus fort, dagues à 45 %). La Cape élimée ne fait plus que te rendre Furtif au début du combat ; le soin passe dans Ombre (4).
+- Ombre : (2) +5 % d'esquive et Furtif toutes les 10 s ; (4) tes Embuscades te rendent 25 % de leurs dégâts en PV et infligent Soins réduits 3 s ; (6) le second coup frappe à 40 %.
+- Apothicaire : 260 PV et 5 d'armure ; Écailles de crapaud : 3 PV toutes les 5 s.
+- Écorcheur : 5 à 7 de dégâts.
+- Perfide : chaque Rupture te soigne de 4 % de tes PV max ; le Chapelet profané applique 1 Malédiction tous les 5 coups et ne soigne plus. Maléfice (4) : une Rupture étourdit la cible 1 s.
+- Nouvelles Techniques épiques : Carnage (Écorcheur), Double dose (Apothicaire), Assaut fantôme (Insaisissable), Page arrachée (Perfide). Clou du cercueil (rare) remplace Transfert ; Ombre jumelle est retirée.
+- Au-delà : Au-delà du dernier souffle (Venin) pour l'Insaisissable ; Au-delà du cocktail passe au Perfide ; Au-delà du plafond devient Au-delà du reflet. Sept Au-delà ont un second type, qui compte pour les synergies. Au-delà de l'éclipse : au début du combat, 1 s plus 0,5 s par compétence d'Ombre au-delà de 8.
+- Lames : (4) tes critiques te soignent de 10 % de leurs dégâts ; (8) Lame de fond, tes critiques infligent en plus 0,03 % des PV max de la cible par altération présente sur elle. Nouveaux Passifs : Plaie ouverte (commune) et Soif de sang (rare).
+- Élan meurtrier : +1 dégât et +5 % de vitesse tant que l'ennemi a au moins 3 altérations différentes ; il compte aussi comme Venin. Tranchant compte aussi comme Ombre et ne cumule plus sur une Embuscade. Lame enduite compte aussi comme Lames.
+- Mauvais sort : Vulnérable 2 s, recharge 10 / 9 / 8 s. Épines venimeuses : 5 s, 2 / 3 / 5 cumuls de Poison et +10 / +12 / +14 d'armure. Exécuteur de l'ombre : 1,5 % des PV max.
+- Lame du dernier souffle : tes Embuscades infligent ×2 et achèvent une cible sous 10 % de PV, boss compris.
+- Nouvelle relique rare, le Manuel annoté : en la prenant, tu apprends un Passif commun ou rare au hasard.
+- Carnet : compétences rangées par type ; un signet par Rogue pour ne voir que ses compétences ; l'infobulle d'une Technique montre ses trois rangs. L'onglet Trésors est retiré.
+- Nouvelles icônes et nouvelles animations pour les nouvelles compétences.
 
 ### 0.1.0-beta.18 (pre-release)
 
