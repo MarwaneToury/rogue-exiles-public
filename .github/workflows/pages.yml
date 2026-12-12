@@ -30,9 +30,11 @@ jobs:
           tag=$(gh release list -R "$GITHUB_REPOSITORY" --limit 1 --json tagName --jq '.[0].tagName')
           gh release download "$tag" -R "$GITHUB_REPOSITORY" --pattern '*.zip' --dir dl
           unzip -q dl/*.zip -d dl
+          # Le dossier du jeu, quel que soit le nom du dossier de l'archive (RoguesExiles jusqu'à la beta.18, RogueExiles ensuite).
+          mv "$(dirname "$(ls -d dl/*/jeu/index.html | head -1)")" site
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: dl/RoguesExiles/jeu
+          path: site
       - id: deployment
         uses: actions/deploy-pages@v4
