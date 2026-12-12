@@ -8,15 +8,30 @@ Un auto-battler roguelike qui se joue dans le navigateur, entièrement à la sou
 
 ### ▶ [Jouer dans le navigateur](https://marwanetoury.github.io/rogue-exiles-public/)
 
-Version en ligne : 0.1.0-beta.19 (pre-release). Rien à installer. Le jeu se joue mieux dans Chrome, Edge ou Firefox, sur ordinateur, en plein écran (F11). Ta sauvegarde reste dans ton navigateur ; connecte-toi avec Discord (Paramètres, depuis le Repaire) pour la garder aussi sur ton compte et la retrouver sur un autre appareil.
+Version en ligne : 0.1.0-beta.20 (pre-release). Rien à installer. Le jeu se joue mieux dans Chrome, Edge ou Firefox, sur ordinateur, en plein écran (F11). Ta sauvegarde reste dans ton navigateur ; connecte-toi avec Discord (Paramètres, depuis le Repaire) pour la garder aussi sur ton compte et la retrouver sur un autre appareil.
 
-**Hors ligne :** télécharge `RogueExiles-0.1.0-beta.19.zip` dans la [release](https://github.com/MarwaneToury/rogue-exiles-public/releases/tag/v0.1.0-beta.19), extrais tout le dossier, puis double-clique sur `Jouer.bat` (Windows). Le fichier `LISEZMOI.txt` de l'archive explique comment faire sur Mac et Linux. Cette version a sa propre sauvegarde, distincte de celle du jeu en ligne.
+**Hors ligne :** télécharge `RogueExiles-0.1.0-beta.20.zip` dans la [release](https://github.com/MarwaneToury/rogue-exiles-public/releases/tag/v0.1.0-beta.20), extrais tout le dossier, puis double-clique sur `Jouer.bat` (Windows). Le fichier `LISEZMOI.txt` de l'archive explique comment faire sur Mac et Linux. Cette version a sa propre sauvegarde, distincte de celle du jeu en ligne.
 
 ## Donner ton avis
 
 Après quelques runs, envoie tes impressions dans un message : ce qui t'a plu, ce qui t'a gêné, les bugs rencontrés.
 
 ## Notes de version
+
+### 0.1.0-beta.20 (pre-release)
+
+- Quatre nouvelles reliques de boss :
+  - **Rouage du Gardien** : tes Techniques ne se rechargent plus avec le temps ; chaque coup que tu portes (attaque ou Technique) avance leur recharge de 1,5 s.
+  - **Ceinture du chasseur** : quand tu tues une Élite, tu gardes un de ses modificateurs en trophée jusqu'à la fin de la run, dans une version à ta mesure (3 trophées au plus ; au-delà, tu choisis lequel remplacer).
+  - **Sceau des quatre écoles** : les paliers de synergie s'atteignent avec une compétence de moins (1, 3, 5 et 7 au lieu de 2, 4, 6 et 8). Les Au-delà ne changent pas.
+  - **Œuf du Wyrm** : chaque trésor revendu au Receleur nourrit l'œuf de sa valeur. À 250 or, il éclôt en dragonnet, et la relique prend sa forme. Sa couleur, tirée au début de la run, reste cachée jusqu'à l'éclosion : braise (+10 % de dégâts de toutes sources), roche (−10 % de dégâts subis, Étourdis et Ralentis deux fois plus courts), marées (0,3 % des PV max rendus chaque seconde, soins reçus +20 %) ou tempêtes (+10 % de vitesse d'attaque, recharges 10 % plus courtes).
+- Nouvelles Techniques communes :
+  - **Dépeçage** (Écorcheur) : un coup à 80 % ; pendant 6 s, chacun de tes critiques retire 1 point d'armure à la cible jusqu'à la fin du combat (2 au rang III).
+  - **Fumigène** (Insaisissable) : pendant 3 s, chaque esquive te rend Furtif.
+  - **Alambic** (Apothicaire) : l'alambic compte chaque cumul de Poison que tu poses ; quand la Technique part, il se vide : 2 dégâts directs par cumul compté (3 et 4 aux rangs II et III). Le compte s'affiche sur sa case en combat.
+- Nouveaux Passifs Ombre + Venin : **Dard dans l'ombre** (commun : tes Embuscades appliquent 3 cumuls de Poison) et **Brume rampante** (rare : chaque seconde où la cible a au moins 6 cumuls de Poison, 10 % de chance de devenir Furtif).
+- Au-delà du sang : tes Saignements ne te rendent plus 5 % de leurs dégâts en PV.
+- Nouvelles icônes : Soif de sang, et les nouvelles compétences et reliques ; Lame enduite, Tranchant et Au-delà du cocktail aux couleurs de leurs types.
 
 ### 0.1.0-beta.19 (pre-release)
 
