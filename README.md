@@ -8,9 +8,9 @@ Un auto-battler roguelike qui se joue dans le navigateur, entièrement à la sou
 
 ### ▶ [Jouer dans le navigateur](https://marwanetoury.github.io/rogue-exiles-public/)
 
-Version en ligne : 0.1.0-beta.24 (pre-release). Rien à installer. Le jeu se joue mieux dans Chrome, Edge ou Firefox, sur ordinateur, en plein écran (F11). Ta sauvegarde reste dans ton navigateur ; connecte-toi avec Discord (Paramètres, depuis le Repaire) pour la garder aussi sur ton compte et la retrouver sur un autre appareil.
+Version en ligne : 0.1.0-beta.25 (pre-release). Rien à installer. Le jeu se joue mieux dans Chrome, Edge ou Firefox, sur ordinateur, en plein écran (F11). Ta sauvegarde reste dans ton navigateur ; connecte-toi avec Discord (Paramètres, depuis le Repaire) pour la garder aussi sur ton compte et la retrouver sur un autre appareil.
 
-**Hors ligne :** télécharge `RogueExiles-0.1.0-beta.24.zip` dans la [release](https://github.com/MarwaneToury/rogue-exiles-public/releases/tag/v0.1.0-beta.24), extrais tout le dossier, puis double-clique sur `Jouer.bat` (Windows). Le fichier `LISEZMOI.txt` de l'archive explique comment faire sur Mac et Linux. Cette version a sa propre sauvegarde, distincte de celle du jeu en ligne.
+**Hors ligne :** télécharge `RogueExiles-0.1.0-beta.25.zip` dans la [release](https://github.com/MarwaneToury/rogue-exiles-public/releases/tag/v0.1.0-beta.25), extrais tout le dossier, puis double-clique sur `Jouer.bat` (Windows). Le fichier `LISEZMOI.txt` de l'archive explique comment faire sur Mac et Linux. Cette version a sa propre sauvegarde, distincte de celle du jeu en ligne.
 
 ## Donner ton avis
 
@@ -18,13 +18,13 @@ Après quelques runs, envoie tes impressions dans un message : ce qui t'a plu, c
 
 ## Notes de version
 
-### 0.1.0-beta.24 (pre-release)
+### 0.1.0-beta.25 (pre-release)
 
-Encore un correctif pour les téléphones.
+Lisibilité sur téléphone.
 
-- **Infobulles au doigt.** Un appui sur une relique, un objet, une altération ou une stat ouvre son infobulle, qui reste jusqu'à l'appui suivant.
-- **Arbre de compétences.** Le premier appui sur un Passif montre ce qu'il fait, sans dépenser de point ; un second appui l'apprend.
+- **Infobulles en grand.** Au doigt, l'infobulle s'ouvre agrandie, en haut ou en bas de l'écran, avec un texte bien plus lisible.
+- **Boutons plus faciles à toucher.** Un appui tombé juste à côté d'un bouton ou d'une case lui est rendu.
 
-Rien d'autre ne change par rapport à la 0.1.0-beta.23 ; ta sauvegarde et ta run en cours sont gardées.
+Le reste des textes (fiches, barres, cartes) est encore petit sur téléphone : c'est à venir. Rien d'autre ne change par rapport à la 0.1.0-beta.24 ; ta sauvegarde et ta run en cours sont gardées.
 
 Les notes des versions précédentes sont sur la page des [releases](https://github.com/MarwaneToury/rogue-exiles-public/releases).
