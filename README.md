@@ -8,9 +8,9 @@ Un auto-battler roguelike qui se joue dans le navigateur, entièrement à la sou
 
 ### ▶ [Jouer dans le navigateur](https://marwanetoury.github.io/rogue-exiles-public/)
 
-Version en ligne : 0.1.0-beta.22 (pre-release). Rien à installer. Le jeu se joue mieux dans Chrome, Edge ou Firefox, sur ordinateur, en plein écran (F11). Ta sauvegarde reste dans ton navigateur ; connecte-toi avec Discord (Paramètres, depuis le Repaire) pour la garder aussi sur ton compte et la retrouver sur un autre appareil.
+Version en ligne : 0.1.0-beta.23 (pre-release). Rien à installer. Le jeu se joue mieux dans Chrome, Edge ou Firefox, sur ordinateur, en plein écran (F11). Ta sauvegarde reste dans ton navigateur ; connecte-toi avec Discord (Paramètres, depuis le Repaire) pour la garder aussi sur ton compte et la retrouver sur un autre appareil.
 
-**Hors ligne :** télécharge `RogueExiles-0.1.0-beta.22.zip` dans la [release](https://github.com/MarwaneToury/rogue-exiles-public/releases/tag/v0.1.0-beta.22), extrais tout le dossier, puis double-clique sur `Jouer.bat` (Windows). Le fichier `LISEZMOI.txt` de l'archive explique comment faire sur Mac et Linux. Cette version a sa propre sauvegarde, distincte de celle du jeu en ligne.
+**Hors ligne :** télécharge `RogueExiles-0.1.0-beta.23.zip` dans la [release](https://github.com/MarwaneToury/rogue-exiles-public/releases/tag/v0.1.0-beta.23), extrais tout le dossier, puis double-clique sur `Jouer.bat` (Windows). Le fichier `LISEZMOI.txt` de l'archive explique comment faire sur Mac et Linux. Cette version a sa propre sauvegarde, distincte de celle du jeu en ligne.
 
 ## Donner ton avis
 
@@ -18,13 +18,14 @@ Après quelques runs, envoie tes impressions dans un message : ce qui t'a plu, c
 
 ## Notes de version
 
-### 0.1.0-beta.22 (pre-release)
+### 0.1.0-beta.23 (pre-release)
 
-Correctif pour les téléphones.
+Suite du correctif pour les téléphones.
 
-- **Écran tourné.** Sur téléphone, le jeu suit la rotation de l'écran et tient dans la partie visible du navigateur : le bas de l'écran ne passe plus sous la barre d'adresse.
-- **Plein écran.** Sur Android, passer en plein écran (Paramètres > Affichage) couche le jeu en paysage, même si la rotation du téléphone est verrouillée.
+- **« Touche pour jouer ».** Sur téléphone tenu droit, un écran te demande un appui : le jeu passe en plein écran et se couche en paysage, même si la rotation du téléphone est verrouillée (Android).
+- **iPhone.** Safari ne permet pas le plein écran : l'écran te demande de tourner ton téléphone, rotation automatique activée.
+- Tu peux aussi fermer cet écran et jouer en portrait.
 
-Rien d'autre ne change par rapport à la 0.1.0-beta.21 ; ta sauvegarde et ta run en cours sont gardées.
+Rien d'autre ne change par rapport à la 0.1.0-beta.22 ; ta sauvegarde et ta run en cours sont gardées.
 
 Les notes des versions précédentes sont sur la page des [releases](https://github.com/MarwaneToury/rogue-exiles-public/releases).
