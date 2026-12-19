@@ -8,9 +8,9 @@ Un auto-battler roguelike qui se joue dans le navigateur, entièrement à la sou
 
 ### ▶ [Jouer dans le navigateur](https://marwanetoury.github.io/rogue-exiles-public/)
 
-Version en ligne : 0.1.0-beta.29 (pre-release). Rien à installer. Le jeu se joue mieux dans Chrome, Edge ou Firefox, sur ordinateur, en plein écran (F11). Ta sauvegarde reste dans ton navigateur ; connecte-toi avec Discord (Paramètres, depuis le Repaire) pour la garder aussi sur ton compte et la retrouver sur un autre appareil.
+Version en ligne : 0.1.0-beta.30 (pre-release). Rien à installer. Le jeu se joue mieux dans Chrome, Edge ou Firefox, sur ordinateur, en plein écran (F11). Ta sauvegarde reste dans ton navigateur ; connecte-toi avec Discord (Paramètres, depuis le Repaire) pour la garder aussi sur ton compte et la retrouver sur un autre appareil.
 
-**Hors ligne :** télécharge `RogueExiles-0.1.0-beta.29.zip` dans la [release](https://github.com/MarwaneToury/rogue-exiles-public/releases/tag/v0.1.0-beta.29), extrais tout le dossier, puis double-clique sur `Jouer.bat` (Windows). Le fichier `LISEZMOI.txt` de l'archive explique comment faire sur Mac et Linux. Cette version a sa propre sauvegarde, distincte de celle du jeu en ligne.
+**Hors ligne :** télécharge `RogueExiles-0.1.0-beta.30.zip` dans la [release](https://github.com/MarwaneToury/rogue-exiles-public/releases/tag/v0.1.0-beta.30), extrais tout le dossier, puis double-clique sur `Jouer.bat` (Windows). Le fichier `LISEZMOI.txt` de l'archive explique comment faire sur Mac et Linux. Cette version a sa propre sauvegarde, distincte de celle du jeu en ligne.
 
 ## Donner ton avis
 
@@ -18,16 +18,13 @@ Après quelques runs, envoie tes impressions dans un message : ce qui t'a plu, c
 
 ## Notes de version
 
-### 0.1.0-beta.29 (pre-release)
+### 0.1.0-beta.30 (pre-release)
 
-Le classement en ligne arrive dans le Carnet.
+Une passe d'optimisation sur les menus et le parcours, pour les PC modestes. Rien ne change à l'écran.
 
-- **Classement par Rogue.** Carnet du Receleur, onglet Records : un signet par Rogue ouvre son classement, un joueur par ligne avec son meilleur Grand Casse.
-- **Les meilleurs d'un coup d'œil.** Sans signet, chaque Rogue a sa carte : ton meilleur score, ton rang, et le premier du classement.
-- **Pour y figurer.** Connecte-toi avec Discord dans les Paramètres : chaque Grand Casse qui bat ton record est envoyé, et tes Grands Casses récents rattrapés à la connexion. Ton pseudo et ton avatar Discord s'affichent.
-- **Build gardé secret.** Les autres ne voient que tes Techniques et ta relique maudite, pas tes reliques ni tes objets.
-- **Lecture libre.** Le classement se lit même sans compte.
-- **Correctif.** La fenêtre qui fait choisir entre deux sauvegardes (navigateur et compte) n'est plus illisible.
+- **Carnet du Receleur.** Le velours se dessine plus vite à la première ouverture d'un onglet : moins d'à-coup sur l'onglet Compétences.
+- **Monstre de la corruption.** La traduction du registre demande beaucoup moins de calcul pendant qu'elle se déroule.
+- **Première salle.** En reprenant une run, le décor corrompu de la première salle se prépare pendant que tu regardes la carte, et non plus au moment d'entrer.
 
 Ta sauvegarde, tes déblocages et ta run en cours sont gardés. L'équilibrage n'est pas encore réglé : tes retours sont les bienvenus.
 
