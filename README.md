@@ -8,9 +8,9 @@ Un auto-battler roguelike qui se joue dans le navigateur, entièrement à la sou
 
 ### ▶ [Jouer dans le navigateur](https://marwanetoury.github.io/rogue-exiles-public/)
 
-Version en ligne : 0.1.0-beta.32 (pre-release). Rien à installer. Le jeu se joue mieux dans Chrome, Edge ou Firefox, sur ordinateur en plein écran (F11), ou sur téléphone tenu à l’horizontale. Ta sauvegarde reste dans ton navigateur ; connecte-toi avec Discord (Paramètres, depuis le Repaire) pour la garder aussi sur ton compte et la retrouver sur un autre appareil.
+Version en ligne : 0.1.0-beta.33 (pre-release). Rien à installer. Le jeu se joue mieux dans Chrome, Edge ou Firefox, sur ordinateur en plein écran (F11), ou sur téléphone tenu à l’horizontale. Sur téléphone, tu peux aussi l’installer comme une appli (Paramètres, ligne « Application »). Ta sauvegarde reste dans ton navigateur ; connecte-toi avec Discord (Paramètres, depuis le Repaire) pour la garder aussi sur ton compte et la retrouver sur un autre appareil.
 
-**Hors ligne :** télécharge `RogueExiles-0.1.0-beta.32.zip` dans la [release](https://github.com/MarwaneToury/rogue-exiles-public/releases/tag/v0.1.0-beta.32), extrais tout le dossier, puis double-clique sur `Jouer.bat` (Windows). Le fichier `LISEZMOI.txt` de l'archive explique comment faire sur Mac et Linux. Cette version a sa propre sauvegarde, distincte de celle du jeu en ligne.
+**Hors ligne :** télécharge `RogueExiles-0.1.0-beta.33.zip` dans la [release](https://github.com/MarwaneToury/rogue-exiles-public/releases/tag/v0.1.0-beta.33), extrais tout le dossier, puis double-clique sur `Jouer.bat` (Windows). Le fichier `LISEZMOI.txt` de l'archive explique comment faire sur Mac et Linux. Cette version a sa propre sauvegarde, distincte de celle du jeu en ligne.
 
 ## Donner ton avis
 
@@ -18,13 +18,14 @@ Après quelques runs, envoie tes impressions dans un message : ce qui t'a plu, c
 
 ## Notes de version
 
-### 0.1.0-beta.32 (pre-release)
+### 0.1.0-beta.33 (pre-release)
 
-Des correctifs pour la version téléphone.
+Le jeu s'installe comme une appli.
 
-- **Arbre de compétences au doigt.** Toucher un Passif ouvre sa fiche avec un bouton « Apprendre ». Une fois le Passif appris, le même bouton propose de monter son rang. Plus besoin de retrouver la case cachée sous la bulle.
-- **Combat sur téléphone.** Les deux fiches de stats et le compteur de dégâts sont alignés sur une même bande et ne débordent plus en bas de l'écran, même quand la barre d'adresse prend de la place.
-- **Passifs des monstres.** Dès deux passifs, la fiche du monstre les liste en compact. Touche un passif pour lire son texte en entier.
+- **Une appli sur ton téléphone.** Le jeu peut s'installer sur l'écran d'accueil, avec sa propre icône. Lancé depuis l'icône, il s'ouvre en plein écran, sans barre du navigateur, et couché en paysage. Sur Android : Paramètres, ligne « Application », bouton « Installer le jeu ». Sur iPhone : menu Partager du navigateur, puis « Sur l'écran d'accueil ». Ça marche aussi sur ordinateur avec Chrome ou Edge.
+- **Le Receleur te le propose** une fois, au Repaire, quand tu joues sur téléphone.
+
+Sur iPhone, l'appli installée a sa propre sauvegarde, séparée de celle de Safari : connecte-toi avec Discord (Paramètres, depuis le Repaire) pour retrouver ta progression. Dis-moi si la connexion Discord marche bien depuis l'appli installée.
 
 Ta sauvegarde, tes déblocages et ta run en cours sont gardés. L'équilibrage n'est pas encore réglé : tes retours sont les bienvenus.
 
