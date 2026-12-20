@@ -8,9 +8,9 @@ Un auto-battler roguelike qui se joue dans le navigateur, entièrement à la sou
 
 ### ▶ [Jouer dans le navigateur](https://marwanetoury.github.io/rogue-exiles-public/)
 
-Version en ligne : 0.1.0-beta.33 (pre-release). Rien à installer. Le jeu se joue mieux dans Chrome, Edge ou Firefox, sur ordinateur en plein écran (F11), ou sur téléphone tenu à l’horizontale. Sur téléphone, tu peux aussi l’installer comme une appli (Paramètres, ligne « Application »). Ta sauvegarde reste dans ton navigateur ; connecte-toi avec Discord (Paramètres, depuis le Repaire) pour la garder aussi sur ton compte et la retrouver sur un autre appareil.
+Version en ligne : 0.1.0-beta.34 (pre-release). Rien à installer. Le jeu se joue mieux dans Chrome, Edge ou Firefox, sur ordinateur en plein écran (F11), ou sur téléphone tenu à l’horizontale. Sur téléphone, tu peux aussi l’installer comme une appli (Paramètres, ligne « Application »). Ta sauvegarde reste dans ton navigateur ; connecte-toi avec Discord (Paramètres, depuis le Repaire) pour la garder aussi sur ton compte et la retrouver sur un autre appareil.
 
-**Hors ligne :** télécharge `RogueExiles-0.1.0-beta.33.zip` dans la [release](https://github.com/MarwaneToury/rogue-exiles-public/releases/tag/v0.1.0-beta.33), extrais tout le dossier, puis double-clique sur `Jouer.bat` (Windows). Le fichier `LISEZMOI.txt` de l'archive explique comment faire sur Mac et Linux. Cette version a sa propre sauvegarde, distincte de celle du jeu en ligne.
+**Hors ligne :** télécharge `RogueExiles-0.1.0-beta.34.zip` dans la [release](https://github.com/MarwaneToury/rogue-exiles-public/releases/tag/v0.1.0-beta.34), extrais tout le dossier, puis double-clique sur `Jouer.bat` (Windows). Le fichier `LISEZMOI.txt` de l'archive explique comment faire sur Mac et Linux. Cette version a sa propre sauvegarde, distincte de celle du jeu en ligne.
 
 ## Donner ton avis
 
@@ -18,14 +18,14 @@ Après quelques runs, envoie tes impressions dans un message : ce qui t'a plu, c
 
 ## Notes de version
 
-### 0.1.0-beta.33 (pre-release)
+### 0.1.0-beta.34 (pre-release)
 
-Le jeu s'installe comme une appli.
+Des écrans de remplacement plus clairs.
 
-- **Une appli sur ton téléphone.** Le jeu peut s'installer sur l'écran d'accueil, avec sa propre icône. Lancé depuis l'icône, il s'ouvre en plein écran, sans barre du navigateur, et couché en paysage. Sur Android : Paramètres, ligne « Application », bouton « Installer le jeu ». Sur iPhone : menu Partager du navigateur, puis « Sur l'écran d'accueil ». Ça marche aussi sur ordinateur avec Chrome ou Edge.
-- **Le Receleur te le propose** une fois, au Repaire, quand tu joues sur téléphone.
-
-Sur iPhone, l'appli installée a sa propre sauvegarde, séparée de celle de Safari : connecte-toi avec Discord (Paramètres, depuis le Repaire) pour retrouver ta progression. Dis-moi si la connexion Discord marche bien depuis l'appli installée.
+- **Oublier une Technique.** Quand tes emplacements sont pleins, survoler une de tes Techniques la retourne : au dos, la carte de la nouvelle, et une bande rouge qui dit laquelle elle remplace et le rang que tu perds. Sur téléphone, un premier appui retourne la carte, un second confirme. Dans les propositions, une Technique qui en fera oublier une autre porte « Remplace une Technique ».
+- **Corruption 9 : la relique abandonnée.** Le monstre de la corruption dévore la relique que tu lui laisses : ses crocs entrent au survol et se referment sur la relique choisie, et le bouton dit « La lui donner ». Elle ne passe plus à l'or comme une relique qu'on prend.
+- **Effets réduits :** la Technique se change en la nouvelle par un fondu.
+- **Correctif :** la barre de défilement qui apparaissait pendant que la carte se retournait.
 
 Ta sauvegarde, tes déblocages et ta run en cours sont gardés. L'équilibrage n'est pas encore réglé : tes retours sont les bienvenus.
 
