@@ -8,9 +8,9 @@ Un auto-battler roguelike qui se joue dans le navigateur, entièrement à la sou
 
 ### ▶ [Jouer dans le navigateur](https://marwanetoury.github.io/rogue-exiles-public/)
 
-Version en ligne : 0.1.0-beta.34 (pre-release). Rien à installer. Le jeu se joue mieux dans Chrome, Edge ou Firefox, sur ordinateur en plein écran (F11), ou sur téléphone tenu à l’horizontale. Sur téléphone, tu peux aussi l’installer comme une appli (Paramètres, ligne « Application »). Ta sauvegarde reste dans ton navigateur ; connecte-toi avec Discord (Paramètres, depuis le Repaire) pour la garder aussi sur ton compte et la retrouver sur un autre appareil.
+Version en ligne : 0.1.0-beta.35 (pre-release). Rien à installer. Le jeu se joue mieux dans Chrome, Edge ou Firefox, sur ordinateur en plein écran (F11), ou sur téléphone tenu à l’horizontale. Sur téléphone, tu peux aussi l’installer comme une appli (Paramètres, ligne « Application »). Ta sauvegarde reste dans ton navigateur ; connecte-toi avec Discord (Paramètres, depuis le Repaire) pour la garder aussi sur ton compte et la retrouver sur un autre appareil.
 
-**Hors ligne :** télécharge `RogueExiles-0.1.0-beta.34.zip` dans la [release](https://github.com/MarwaneToury/rogue-exiles-public/releases/tag/v0.1.0-beta.34), extrais tout le dossier, puis double-clique sur `Jouer.bat` (Windows). Le fichier `LISEZMOI.txt` de l'archive explique comment faire sur Mac et Linux. Cette version a sa propre sauvegarde, distincte de celle du jeu en ligne.
+**Hors ligne :** télécharge `RogueExiles-0.1.0-beta.35.zip` dans la [release](https://github.com/MarwaneToury/rogue-exiles-public/releases/tag/v0.1.0-beta.35), extrais tout le dossier, puis double-clique sur `Jouer.bat` (Windows). Le fichier `LISEZMOI.txt` de l'archive explique comment faire sur Mac et Linux. Cette version a sa propre sauvegarde, distincte de celle du jeu en ligne.
 
 ## Donner ton avis
 
@@ -18,15 +18,19 @@ Après quelques runs, envoie tes impressions dans un message : ce qui t'a plu, c
 
 ## Notes de version
 
-### 0.1.0-beta.34 (pre-release)
+### 0.1.0-beta.35 (pre-release)
 
-Des écrans de remplacement plus clairs.
+Une grosse mise à jour : objets, arbres, reliques et monstres.
 
-- **Oublier une Technique.** Quand tes emplacements sont pleins, survoler une de tes Techniques la retourne : au dos, la carte de la nouvelle, et une bande rouge qui dit laquelle elle remplace et le rang que tu perds. Sur téléphone, un premier appui retourne la carte, un second confirme. Dans les propositions, une Technique qui en fera oublier une autre porte « Remplace une Technique ».
-- **Corruption 9 : la relique abandonnée.** Le monstre de la corruption dévore la relique que tu lui laisses : ses crocs entrent au survol et se referment sur la relique choisie, et le bouton dit « La lui donner ». Elle ne passe plus à l'or comme une relique qu'on prend.
-- **Effets réduits :** la Technique se change en la nouvelle par un fondu.
-- **Correctif :** la barre de défilement qui apparaissait pendant que la carte se retournait.
+- **Objets refaits.** 63 objets, sans malus caché, et huit panoplies qui donnent un bonus à 2 et 4 pièces. Chez le Receleur, un nouvel étal : six cases à lire d'un coup d'œil et une grande fiche qui explique l'article.
+- **Arbres repris.** Un Passif se monte maintenant jusqu'au rang III. L'Insaisissable lance des dagues, qui restent plantées dans la cible ; l'Apothicaire vole des stats à l'ennemi ; l'Écorcheur a de nouveaux rangs.
+- **Une Légendaire par relique de base.** Chaque relique de départ mène à sa propre Légendaire, avec de nouvelles icônes et deux animations (Mille-Lames, Lame du dernier souffle).
+- **Coffres simplifiés.** On l'ouvre ou on le laisse : plus de crochetage.
+- **Monstres rééquilibrés.** Chaque monstre est réglé pour son étage, plusieurs ont une nouvelle mécanique, et tous frappent un peu moins fort.
+- **Reliques.** Dichromie, une nouvelle relique maudite avec son propre arbre. Le Livre de comptes et la Tirelire ont un nouvel effet. La Lettre de recommandation donne sa potion dès l'entrée chez le Receleur.
+- **Sons et musique.** Un bruitage par Technique, une nouvelle musique au Repaire, et des volumes plus doux par défaut.
+- **Confort.** Après un boss, l'arbre s'ouvre avant la descente si tu as des points à placer. Les curseurs de volume glissent.
 
-Ta sauvegarde, tes déblocages et ta run en cours sont gardés. L'équilibrage n'est pas encore réglé : tes retours sont les bienvenus.
+Ta sauvegarde, tes déblocages et ta run en cours sont gardés. L'équilibrage bouge encore : tes retours sont les bienvenus.
 
 Les notes des versions précédentes sont sur la page des [releases](https://github.com/MarwaneToury/rogue-exiles-public/releases).
