@@ -8,9 +8,9 @@ Un auto-battler roguelike qui se joue dans le navigateur, entièrement à la sou
 
 ### ▶ [Jouer dans le navigateur](https://marwanetoury.github.io/rogue-exiles-public/)
 
-Version en ligne : 0.1.0-beta.45 (pre-release). Rien à installer. Le jeu se joue mieux dans Chrome, Edge ou Firefox, sur ordinateur en plein écran (F11), ou sur téléphone tenu à l’horizontale. Sur téléphone, tu peux aussi l’installer comme une appli (Paramètres, ligne « Application »). Ta sauvegarde reste dans ton navigateur ; connecte-toi avec Discord (Paramètres, depuis le Repaire) pour la garder aussi sur ton compte et la retrouver sur un autre appareil.
+Version en ligne : 0.1.0-beta.46 (pre-release). Rien à installer. Le jeu se joue mieux dans Chrome, Edge ou Firefox, sur ordinateur en plein écran (F11), ou sur téléphone tenu à l’horizontale. Sur téléphone, tu peux aussi l’installer comme une appli (Paramètres, ligne « Application »). Ta sauvegarde reste dans ton navigateur ; connecte-toi avec Discord (Paramètres, depuis le Repaire) pour la garder aussi sur ton compte et la retrouver sur un autre appareil.
 
-**Hors ligne :** télécharge `RogueExiles-0.1.0-beta.45.zip` dans la [release](https://github.com/MarwaneToury/rogue-exiles-public/releases/tag/v0.1.0-beta.45), extrais tout le dossier, puis double-clique sur `Jouer.bat` (Windows). Le fichier `LISEZMOI.txt` de l'archive explique comment faire sur Mac et Linux. Cette version a sa propre sauvegarde, distincte de celle du jeu en ligne.
+**Hors ligne :** télécharge `RogueExiles-0.1.0-beta.46.zip` dans la [release](https://github.com/MarwaneToury/rogue-exiles-public/releases/tag/v0.1.0-beta.46), extrais tout le dossier, puis double-clique sur `Jouer.bat` (Windows). Le fichier `LISEZMOI.txt` de l'archive explique comment faire sur Mac et Linux. Cette version a sa propre sauvegarde, distincte de celle du jeu en ligne.
 
 ## Donner ton avis
 
@@ -18,13 +18,18 @@ Après quelques runs, envoie tes impressions dans un message : ce qui t'a plu, c
 
 ## Notes de version
 
-### 0.1.0-beta.45 (pre-release)
+### 0.1.0-beta.46 (pre-release)
 
-Une petite version : le Build en grand, et de quoi mieux suivre la bêta.
+Une version pour les téléphones : le jeu chauffait et ramait, il travaille maintenant beaucoup moins.
 
-- **Build en écran entier.** Sur ordinateur aussi, le Build s'ouvre comme un écran à part entière, plus comme une fenêtre posée sur le jeu.
-- **Bourdon du pèlerin.** Sa carte n'écrit plus ses stats « avant → après » : elle dit ce qu'il donne et sa panoplie.
-- **Statistiques anonymes.** Le jeu note maintenant chaque partie lancée, finie ou abandonnée (Rogue, corruption, étage atteint), pour m'aider à régler la bêta. Aucune donnée personnelle : un identifiant tiré au hasard par navigateur, et ton pseudo Discord seulement si tu es connecté.
+- **Téléphone qui chauffe.** Le jeu redessinait tout l'écran jusqu'à 120 fois par seconde, même quand rien ne bougeait. Sur téléphone, il se limite à 30 images par seconde hors combat et 60 en combat.
+- **Carte bien plus légère.** C'était l'écran le plus lourd du jeu : son dessin demande quatre fois moins de travail, sur téléphone comme sur ordinateur.
+- **Appuis plus vifs.** Les boutons répondent plus vite, le processeur n'étant plus occupé en continu.
+- **Jeu en arrière-plan.** Sur téléphone, le jeu et la musique s'arrêtent quand tu changes d'appli ou verrouilles l'écran, et reprennent au retour.
+- **Build et arbre ouverts.** Le jeu caché derrière ne tourne presque plus.
+- **Coup fatal.** L'image ne se fige plus un instant quand le monstre tombe.
+
+Si ton téléphone chauffe encore, dis-moi sur quel écran : c'est le genre de retour qui m'aide le plus.
 
 Ta sauvegarde, tes déblocages et ta run en cours sont gardés. L'équilibrage bouge encore : tes retours sont les bienvenus.
 
