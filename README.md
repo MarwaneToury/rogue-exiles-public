@@ -8,9 +8,9 @@ Un auto-battler roguelike qui se joue dans le navigateur, entièrement à la sou
 
 ### ▶ [Jouer dans le navigateur](https://marwanetoury.github.io/rogue-exiles-public/)
 
-Version en ligne : 0.1.0-beta.44 (pre-release). Rien à installer. Le jeu se joue mieux dans Chrome, Edge ou Firefox, sur ordinateur en plein écran (F11), ou sur téléphone tenu à l’horizontale. Sur téléphone, tu peux aussi l’installer comme une appli (Paramètres, ligne « Application »). Ta sauvegarde reste dans ton navigateur ; connecte-toi avec Discord (Paramètres, depuis le Repaire) pour la garder aussi sur ton compte et la retrouver sur un autre appareil.
+Version en ligne : 0.1.0-beta.45 (pre-release). Rien à installer. Le jeu se joue mieux dans Chrome, Edge ou Firefox, sur ordinateur en plein écran (F11), ou sur téléphone tenu à l’horizontale. Sur téléphone, tu peux aussi l’installer comme une appli (Paramètres, ligne « Application »). Ta sauvegarde reste dans ton navigateur ; connecte-toi avec Discord (Paramètres, depuis le Repaire) pour la garder aussi sur ton compte et la retrouver sur un autre appareil.
 
-**Hors ligne :** télécharge `RogueExiles-0.1.0-beta.44.zip` dans la [release](https://github.com/MarwaneToury/rogue-exiles-public/releases/tag/v0.1.0-beta.44), extrais tout le dossier, puis double-clique sur `Jouer.bat` (Windows). Le fichier `LISEZMOI.txt` de l'archive explique comment faire sur Mac et Linux. Cette version a sa propre sauvegarde, distincte de celle du jeu en ligne.
+**Hors ligne :** télécharge `RogueExiles-0.1.0-beta.45.zip` dans la [release](https://github.com/MarwaneToury/rogue-exiles-public/releases/tag/v0.1.0-beta.45), extrais tout le dossier, puis double-clique sur `Jouer.bat` (Windows). Le fichier `LISEZMOI.txt` de l'archive explique comment faire sur Mac et Linux. Cette version a sa propre sauvegarde, distincte de celle du jeu en ligne.
 
 ## Donner ton avis
 
@@ -18,15 +18,13 @@ Après quelques runs, envoie tes impressions dans un message : ce qui t'a plu, c
 
 ## Notes de version
 
-### 0.1.0-beta.44 (pre-release)
+### 0.1.0-beta.45 (pre-release)
 
-Une troisième passe sur le téléphone, après vos retours sur la bêta 43.
+Une petite version : le Build en grand, et de quoi mieux suivre la bêta.
 
-- **Paramètres (téléphone).** Plus que deux onglets, « Jeu et son » et « Écran et compte », écrits plus gros. Pendant une run, « Sauvegarder et quitter » et « Abandonner la run » sont à gauche, toujours sous la main.
-- **Volume.** Couper le son ou la musique ne décale plus les boutons.
-- **Arbre (téléphone).** L'arbre s'ouvre agrandi, avec des Passifs bien plus gros, et se déplace en glissant le doigt. Le bouton « Voir tout » le remontre en entier.
-- **Fiches au doigt.** La fiche d'un Passif ou d'une relique se range à côté de ce que tu touches au lieu de le couvrir.
-- **Build (téléphone).** Le Build est un écran entier : plus de place, un texte et des cases plus gros, « Fermer » en bas à gauche.
+- **Build en écran entier.** Sur ordinateur aussi, le Build s'ouvre comme un écran à part entière, plus comme une fenêtre posée sur le jeu.
+- **Bourdon du pèlerin.** Sa carte n'écrit plus ses stats « avant → après » : elle dit ce qu'il donne et sa panoplie.
+- **Statistiques anonymes.** Le jeu note maintenant chaque partie lancée, finie ou abandonnée (Rogue, corruption, étage atteint), pour m'aider à régler la bêta. Aucune donnée personnelle : un identifiant tiré au hasard par navigateur, et ton pseudo Discord seulement si tu es connecté.
 
 Ta sauvegarde, tes déblocages et ta run en cours sont gardés. L'équilibrage bouge encore : tes retours sont les bienvenus.
 
