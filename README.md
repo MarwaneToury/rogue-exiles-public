@@ -8,9 +8,9 @@ Un auto-battler roguelike qui se joue dans le navigateur, entièrement à la sou
 
 ### ▶ [Jouer dans le navigateur](https://marwanetoury.github.io/rogue-exiles-public/)
 
-Version en ligne : 0.1.0-beta.40 (pre-release). Rien à installer. Le jeu se joue mieux dans Chrome, Edge ou Firefox, sur ordinateur en plein écran (F11), ou sur téléphone tenu à l’horizontale. Sur téléphone, tu peux aussi l’installer comme une appli (Paramètres, ligne « Application »). Ta sauvegarde reste dans ton navigateur ; connecte-toi avec Discord (Paramètres, depuis le Repaire) pour la garder aussi sur ton compte et la retrouver sur un autre appareil.
+Version en ligne : 0.1.0-beta.41 (pre-release). Rien à installer. Le jeu se joue mieux dans Chrome, Edge ou Firefox, sur ordinateur en plein écran (F11), ou sur téléphone tenu à l’horizontale. Sur téléphone, tu peux aussi l’installer comme une appli (Paramètres, ligne « Application »). Ta sauvegarde reste dans ton navigateur ; connecte-toi avec Discord (Paramètres, depuis le Repaire) pour la garder aussi sur ton compte et la retrouver sur un autre appareil.
 
-**Hors ligne :** télécharge `RogueExiles-0.1.0-beta.40.zip` dans la [release](https://github.com/MarwaneToury/rogue-exiles-public/releases/tag/v0.1.0-beta.40), extrais tout le dossier, puis double-clique sur `Jouer.bat` (Windows). Le fichier `LISEZMOI.txt` de l'archive explique comment faire sur Mac et Linux. Cette version a sa propre sauvegarde, distincte de celle du jeu en ligne.
+**Hors ligne :** télécharge `RogueExiles-0.1.0-beta.41.zip` dans la [release](https://github.com/MarwaneToury/rogue-exiles-public/releases/tag/v0.1.0-beta.41), extrais tout le dossier, puis double-clique sur `Jouer.bat` (Windows). Le fichier `LISEZMOI.txt` de l'archive explique comment faire sur Mac et Linux. Cette version a sa propre sauvegarde, distincte de celle du jeu en ligne.
 
 ## Donner ton avis
 
@@ -18,12 +18,18 @@ Après quelques runs, envoie tes impressions dans un message : ce qui t'a plu, c
 
 ## Notes de version
 
-### 0.1.0-beta.40 (pre-release)
+### 0.1.0-beta.41 (pre-release)
 
-Une retouche de la bêta 39.
+Une version pour le téléphone. Sur ordinateur, rien ne change.
 
-- **Techniques Surpuissantes, l'offre du début.** La pourriture ne ronge plus l'icône : elle prend le cadre de la fiche, et des racines rampent vers l'icône, qui reste nette. Chaque fiche a son dessin.
-- **Build et combat.** La pourriture y reste sur la case de la Technique, mieux serrée autour de l'icône.
+- **Boutons.** Tous les boutons sont à peu près deux fois plus hauts, « Masquer » et l'engrenage compris. Les petites fenêtres prennent presque toute la largeur.
+- **Carte.** Un seul appui sur une salle et tu y vas. Pour lire sa fiche, garde le doigt dessus. La zone d'appui est plus large.
+- **Combat.** Les deux fiches ne montrent que l'essentiel ; un appui sur une fiche montre toutes ses stats. Le compteur de dégâts est fermé au début : le bouton « Dégâts » l'ouvre.
+- **Arbre et Build.** « Fermer » est en haut du panneau de l'arbre, les synergies se déplient d'un appui, comme « En détail » dans le Build.
+- **Rencontres.** Le récit en haut, les options dessous sur toute la largeur. Trois défauts d'affichage corrigés.
+- **Coffre et choix.** Les cartes n'affichent plus leur phrase d'ambiance : trois reliques tiennent sans défiler.
+- **Hauts faits.** Trois avis par page au lieu de six, écrits bien plus gros.
+- **Paramètres et départ.** Plus de bouton coupé au bord de l'écran.
 
 Ta sauvegarde, tes déblocages et ta run en cours sont gardés. L'équilibrage bouge encore : tes retours sont les bienvenus.
 
