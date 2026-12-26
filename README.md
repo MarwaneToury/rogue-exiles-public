@@ -8,9 +8,9 @@ Un auto-battler roguelike qui se joue dans le navigateur, entièrement à la sou
 
 ### ▶ [Jouer dans le navigateur](https://marwanetoury.github.io/rogue-exiles-public/)
 
-Version en ligne : 0.1.0-beta.41 (pre-release). Rien à installer. Le jeu se joue mieux dans Chrome, Edge ou Firefox, sur ordinateur en plein écran (F11), ou sur téléphone tenu à l’horizontale. Sur téléphone, tu peux aussi l’installer comme une appli (Paramètres, ligne « Application »). Ta sauvegarde reste dans ton navigateur ; connecte-toi avec Discord (Paramètres, depuis le Repaire) pour la garder aussi sur ton compte et la retrouver sur un autre appareil.
+Version en ligne : 0.1.0-beta.42 (pre-release). Rien à installer. Le jeu se joue mieux dans Chrome, Edge ou Firefox, sur ordinateur en plein écran (F11), ou sur téléphone tenu à l’horizontale. Sur téléphone, tu peux aussi l’installer comme une appli (Paramètres, ligne « Application »). Ta sauvegarde reste dans ton navigateur ; connecte-toi avec Discord (Paramètres, depuis le Repaire) pour la garder aussi sur ton compte et la retrouver sur un autre appareil.
 
-**Hors ligne :** télécharge `RogueExiles-0.1.0-beta.41.zip` dans la [release](https://github.com/MarwaneToury/rogue-exiles-public/releases/tag/v0.1.0-beta.41), extrais tout le dossier, puis double-clique sur `Jouer.bat` (Windows). Le fichier `LISEZMOI.txt` de l'archive explique comment faire sur Mac et Linux. Cette version a sa propre sauvegarde, distincte de celle du jeu en ligne.
+**Hors ligne :** télécharge `RogueExiles-0.1.0-beta.42.zip` dans la [release](https://github.com/MarwaneToury/rogue-exiles-public/releases/tag/v0.1.0-beta.42), extrais tout le dossier, puis double-clique sur `Jouer.bat` (Windows). Le fichier `LISEZMOI.txt` de l'archive explique comment faire sur Mac et Linux. Cette version a sa propre sauvegarde, distincte de celle du jeu en ligne.
 
 ## Donner ton avis
 
@@ -18,18 +18,17 @@ Après quelques runs, envoie tes impressions dans un message : ce qui t'a plu, c
 
 ## Notes de version
 
-### 0.1.0-beta.41 (pre-release)
+### 0.1.0-beta.42 (pre-release)
 
-Une version pour le téléphone. Sur ordinateur, rien ne change.
+Une version de corrections pour le téléphone. Sur ordinateur, rien ne change.
 
-- **Boutons.** Tous les boutons sont à peu près deux fois plus hauts, « Masquer » et l'engrenage compris. Les petites fenêtres prennent presque toute la largeur.
-- **Carte.** Un seul appui sur une salle et tu y vas. Pour lire sa fiche, garde le doigt dessus. La zone d'appui est plus large.
-- **Combat.** Les deux fiches ne montrent que l'essentiel ; un appui sur une fiche montre toutes ses stats. Le compteur de dégâts est fermé au début : le bouton « Dégâts » l'ouvre.
-- **Arbre et Build.** « Fermer » est en haut du panneau de l'arbre, les synergies se déplient d'un appui, comme « En détail » dans le Build.
-- **Rencontres.** Le récit en haut, les options dessous sur toute la largeur. Trois défauts d'affichage corrigés.
-- **Coffre et choix.** Les cartes n'affichent plus leur phrase d'ambiance : trois reliques tiennent sans défiler.
-- **Hauts faits.** Trois avis par page au lieu de six, écrits bien plus gros.
-- **Paramètres et départ.** Plus de bouton coupé au bord de l'écran.
+- **Toutes les tailles d'écran.** Sur un téléphone plus petit, ou dans le navigateur avec sa barre d'adresse, le texte sortait de ses cadres un peu partout. Il suit maintenant la taille de l'écran, comme le reste.
+- **Carnet.** Le Guide ne sort plus de l'écran, les Records ne sont plus coupés, les noms des compétences s'écrivent en entier. Les onglets tiennent sur une ligne.
+- **Corruption.** Devant le monstre, les quatre lois et les trois reliques à abandonner tiennent à l'écran sans défiler.
+- **Offres.** Les cartes d'une offre de Techniques sont plus larges : un texte long ne déborde plus.
+- **Combat.** Le compteur de dégâts ne sort plus par le bas et écrit les noms en entier. Une fiche dépliée montre ses six stats, chacune avec son nom.
+- **Carte.** La barre du haut ne dépasse plus de l'écran. Un appui bref part toujours vers la salle, même sur un téléphone qui rame.
+- **Au doigt.** Tirer vers le bas ne recharge plus la page ; le doigt tenu n'ouvre plus le menu du navigateur.
 
 Ta sauvegarde, tes déblocages et ta run en cours sont gardés. L'équilibrage bouge encore : tes retours sont les bienvenus.
 
