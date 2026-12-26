@@ -8,9 +8,9 @@ Un auto-battler roguelike qui se joue dans le navigateur, entièrement à la sou
 
 ### ▶ [Jouer dans le navigateur](https://marwanetoury.github.io/rogue-exiles-public/)
 
-Version en ligne : 0.1.0-beta.46 (pre-release). Rien à installer. Le jeu se joue mieux dans Chrome, Edge ou Firefox, sur ordinateur en plein écran (F11), ou sur téléphone tenu à l’horizontale. Sur téléphone, tu peux aussi l’installer comme une appli (Paramètres, ligne « Application »). Ta sauvegarde reste dans ton navigateur ; connecte-toi avec Discord (Paramètres, depuis le Repaire) pour la garder aussi sur ton compte et la retrouver sur un autre appareil.
+Version en ligne : 0.1.0-beta.47 (pre-release). Rien à installer. Le jeu se joue mieux dans Chrome, Edge ou Firefox, sur ordinateur en plein écran (F11), ou sur téléphone tenu à l’horizontale. Sur téléphone, tu peux aussi l’installer comme une appli (Paramètres, ligne « Application »). Ta sauvegarde reste dans ton navigateur ; connecte-toi avec Discord (Paramètres, depuis le Repaire) pour la garder aussi sur ton compte et la retrouver sur un autre appareil.
 
-**Hors ligne :** télécharge `RogueExiles-0.1.0-beta.46.zip` dans la [release](https://github.com/MarwaneToury/rogue-exiles-public/releases/tag/v0.1.0-beta.46), extrais tout le dossier, puis double-clique sur `Jouer.bat` (Windows). Le fichier `LISEZMOI.txt` de l'archive explique comment faire sur Mac et Linux. Cette version a sa propre sauvegarde, distincte de celle du jeu en ligne.
+**Hors ligne :** télécharge `RogueExiles-0.1.0-beta.47.zip` dans la [release](https://github.com/MarwaneToury/rogue-exiles-public/releases/tag/v0.1.0-beta.47), extrais tout le dossier, puis double-clique sur `Jouer.bat` (Windows). Le fichier `LISEZMOI.txt` de l'archive explique comment faire sur Mac et Linux. Cette version a sa propre sauvegarde, distincte de celle du jeu en ligne.
 
 ## Donner ton avis
 
@@ -20,18 +20,12 @@ Après quelques runs, envoie tes impressions dans un message : ce qui t'a plu, c
 
 ## Notes de version
 
-### 0.1.0-beta.46 (pre-release)
+### 0.1.0-beta.47 (pre-release)
 
-Une version pour les téléphones : le jeu chauffait et ramait, il travaille maintenant beaucoup moins.
+Une petite version, dans la suite de la bêta 46.
 
-- **Téléphone qui chauffe.** Le jeu redessinait tout l'écran jusqu'à 120 fois par seconde, même quand rien ne bougeait. Sur téléphone, il se limite à 30 images par seconde hors combat et 60 en combat.
-- **Carte bien plus légère.** C'était l'écran le plus lourd du jeu : son dessin demande quatre fois moins de travail, sur téléphone comme sur ordinateur.
-- **Appuis plus vifs.** Les boutons répondent plus vite, le processeur n'étant plus occupé en continu.
-- **Jeu en arrière-plan.** Sur téléphone, le jeu et la musique s'arrêtent quand tu changes d'appli ou verrouilles l'écran, et reprennent au retour.
-- **Build et arbre ouverts.** Le jeu caché derrière ne tourne presque plus.
-- **Coup fatal.** L'image ne se fige plus un instant quand le monstre tombe.
-
-Si ton téléphone chauffe encore, dis-moi sur quel écran : c'est le genre de retour qui m'aide le plus.
+- **« Effets réduits » soulage aussi les ordinateurs.** Activé, le jeu se limite à 30 images par seconde hors combat et 60 en combat, comme sur téléphone. Si ton PC rame ou si son ventilateur s'emballe, c'est le réglage à activer (Paramètres).
+- **Menus un peu plus légers.** Quelques dessins du Repaire et de l'arbre demandent moins de travail.
 
 Ta sauvegarde, tes déblocages et ta run en cours sont gardés. L'équilibrage bouge encore : tes retours sont les bienvenus.
 
