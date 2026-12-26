@@ -8,25 +8,24 @@ Un auto-battler roguelike qui se joue dans le navigateur, entièrement à la sou
 
 ### ▶ [Jouer dans le navigateur](https://marwanetoury.github.io/rogue-exiles-public/)
 
-Version en ligne : 0.1.0-beta.48 (pre-release). Rien à installer. Le jeu se joue mieux dans Chrome, Edge ou Firefox, sur ordinateur en plein écran (F11), ou sur téléphone tenu à l’horizontale. Sur téléphone, tu peux aussi l’installer comme une appli (Paramètres, ligne « Application »). Ta sauvegarde reste dans ton navigateur ; connecte-toi avec Discord (Paramètres, depuis le Repaire) pour la garder aussi sur ton compte et la retrouver sur un autre appareil.
+Version en ligne : 0.1.0-beta.49 (pre-release). Rien à installer. Le jeu se joue mieux dans Chrome, Edge ou Firefox, sur ordinateur en plein écran (F11), ou sur téléphone tenu à l’horizontale. Sur téléphone, tu peux aussi l’installer comme une appli (Paramètres, ligne « Application »). Ta sauvegarde reste dans ton navigateur ; connecte-toi avec Discord (Paramètres, depuis le Repaire) pour la garder aussi sur ton compte et la retrouver sur un autre appareil.
 
-**Hors ligne :** télécharge `RogueExiles-0.1.0-beta.48.zip` dans la [release](https://github.com/MarwaneToury/rogue-exiles-public/releases/tag/v0.1.0-beta.48), extrais tout le dossier, puis double-clique sur `Jouer.bat` (Windows). Le fichier `LISEZMOI.txt` de l'archive explique comment faire sur Mac et Linux. Cette version a sa propre sauvegarde, distincte de celle du jeu en ligne.
+**Hors ligne :** télécharge `RogueExiles-0.1.0-beta.49.zip` dans la [release](https://github.com/MarwaneToury/rogue-exiles-public/releases/tag/v0.1.0-beta.49), extrais tout le dossier, puis double-clique sur `Jouer.bat` (Windows). Le fichier `LISEZMOI.txt` de l'archive explique comment faire sur Mac et Linux. Cette version a sa propre sauvegarde, distincte de celle du jeu en ligne.
 
 ## Donner ton avis
 
 Après quelques runs, envoie tes impressions dans un message : ce qui t'a plu, ce qui t'a gêné, les bugs rencontrés.
 
-**Statistiques anonymes :** le jeu note chaque partie lancée, finie ou abandonnée (Rogue, corruption, étage atteint), pour m'aider à régler la bêta. Aucune donnée personnelle : un identifiant tiré au hasard par navigateur, et ton pseudo Discord seulement si tu es connecté.
+**Statistiques anonymes :** le jeu note chaque partie lancée, finie ou abandonnée (Rogue, corruption, étage atteint, build de fin de run), pour m'aider à régler la bêta. Aucune donnée personnelle : un identifiant tiré au hasard par navigateur, et ton pseudo Discord seulement si tu es connecté.
 
 ## Notes de version
 
-### 0.1.0-beta.48 (pre-release)
+### 0.1.0-beta.49 (pre-release)
 
-Trois retouches pour le téléphone.
+L'arbre de compétences sur téléphone.
 
-- **Arbre de compétences.** Plus de mode agrandi qui glisse au doigt, ni de bouton « Agrandir » : l'arbre s'affiche en entier, un peu plus gros, et son panneau se range sur le côté de l'écran.
-- **Carte.** La barre du haut (Cran, étage, niveau, Arbre, Build) est plus fine, pour laisser la place à la carte.
-- **Build.** Sur téléphone, il ne montre plus les Passifs : ils se lisent dans l'arbre.
+- **Arbre étalé.** Sur téléphone, l'arbre prend toute la largeur libre et ses Passifs sont plus gros, plus faciles à toucher.
+- **Panneau de l'arbre.** « Fermer », les points et les types restent dans le cadre du jeu : la bêta 48 les avait rangés sur le bord de l'écran.
 
 Ta sauvegarde, tes déblocages et ta run en cours sont gardés. L'équilibrage bouge encore : tes retours sont les bienvenus.
 
