@@ -16,6 +16,8 @@ Version en ligne : 0.1.0-beta.46 (pre-release). Rien à installer. Le jeu se jou
 
 Après quelques runs, envoie tes impressions dans un message : ce qui t'a plu, ce qui t'a gêné, les bugs rencontrés.
 
+**Statistiques anonymes :** le jeu note chaque partie lancée, finie ou abandonnée (Rogue, corruption, étage atteint), pour m'aider à régler la bêta. Aucune donnée personnelle : un identifiant tiré au hasard par navigateur, et ton pseudo Discord seulement si tu es connecté.
+
 ## Notes de version
 
 ### 0.1.0-beta.46 (pre-release)
