@@ -8,9 +8,9 @@ Un auto-battler roguelike qui se joue dans le navigateur, entièrement à la sou
 
 ### ▶ [Jouer dans le navigateur](https://marwanetoury.github.io/rogue-exiles-public/)
 
-Version en ligne : 0.1.0-beta.50 (pre-release). Rien à installer. Le jeu se joue mieux dans Chrome, Edge ou Firefox, sur ordinateur en plein écran (F11), ou sur téléphone tenu à l’horizontale. Sur téléphone, tu peux aussi l’installer comme une appli (Paramètres, ligne « Application »). Ta sauvegarde reste dans ton navigateur ; connecte-toi avec Discord (Paramètres, depuis le Repaire) pour la garder aussi sur ton compte et la retrouver sur un autre appareil.
+Version en ligne : 0.1.0-beta.51 (pre-release). Rien à installer. Le jeu se joue mieux dans Chrome, Edge ou Firefox, sur ordinateur en plein écran (F11), ou sur téléphone tenu à l’horizontale. Sur téléphone, tu peux aussi l’installer comme une appli (Paramètres, ligne « Application »). Ta sauvegarde reste dans ton navigateur ; connecte-toi avec Discord (Paramètres, depuis le Repaire) pour la garder aussi sur ton compte et la retrouver sur un autre appareil.
 
-**Hors ligne :** télécharge `RogueExiles-0.1.0-beta.50.zip` dans la [release](https://github.com/MarwaneToury/rogue-exiles-public/releases/tag/v0.1.0-beta.50), extrais tout le dossier, puis double-clique sur `Jouer.bat` (Windows). Le fichier `LISEZMOI.txt` de l'archive explique comment faire sur Mac et Linux. Cette version a sa propre sauvegarde, distincte de celle du jeu en ligne.
+**Hors ligne :** télécharge `RogueExiles-0.1.0-beta.51.zip` dans la [release](https://github.com/MarwaneToury/rogue-exiles-public/releases/tag/v0.1.0-beta.51), extrais tout le dossier, puis double-clique sur `Jouer.bat` (Windows). Le fichier `LISEZMOI.txt` de l'archive explique comment faire sur Mac et Linux. Cette version a sa propre sauvegarde, distincte de celle du jeu en ligne.
 
 ## Donner ton avis
 
@@ -20,20 +20,17 @@ Après quelques runs, envoie tes impressions dans un message : ce qui t'a plu, c
 
 ## Notes de version
 
-### 0.1.0-beta.50 (pre-release)
+### 0.1.0-beta.51 (pre-release)
 
-De nouvelles reliques, deux panoplies, et presque tous les objets redessinés.
+Le monstre de la corruption te montre maintenant ce qui t'attend, avec des images, avant de descendre.
 
-- **Vingt-deux nouvelles reliques**, de la Commune à celle de Boss, et plusieurs anciennes refaites ou changées de rareté.
-- **Deux nouvelles panoplies** : le Beau parleur, qui mise sur le Charisme, et le Bagarreur, qui encaisse et cogne.
-- **Objets redessinés.** La plupart ont une nouvelle icône, et beaucoup un nouveau nom. Un objet que tu connaissais a pu changer d'apparence, pas d'effet, sauf exceptions ci-dessous.
-- **« Attaque » au lieu de « Dégâts ».** La stat du Rogue change de nom, pour ne plus la confondre avec les dégâts d'un coup. Pendant une run, tes Techniques montrent ce que vaut leur part d'attaque.
-- **Esquive en points**, comme l'armure : plus tu en as, moins chaque point ajoute.
-- **Potion de vitalité** à la place de la Potion de soin : plus de PV max pendant quelques combats. Les potions sont plus rares.
-- **Malus des objets revus** : les PV perdus sont un nombre fixe, et la Couronne de papier comme la Fiole fêlée ne coûtent plus de PV.
-- **Icônes des stats redessinées**, et textes plus gros sur ordinateur dans les infobulles et les cartes de choix.
-- **Carnet** : les reliques sont rangées par rareté.
-- **Corrections** : Enclume damnée, Vitrine du Collectionneur, Masque sans visage, volume des Techniques.
+- **Corruption : chaque règle montrée au départ.** Le Champion sur la vraie carte de l'étage 2, la Technique volée, les trois Passifs corrompus, la liste des boss chimères et la Hantise ont chacun leur écran.
+- **Le manuel volé** (corruption 3) : une seule Technique volée pour toutes les Élites de la run, au lieu d'une différente à chaque fois.
+- **Relique de Boss au départ** dès la corruption 0, si tu en as une au Reliquaire.
+- **Dégâts critiques** : tous les Rogues commencent à ×2. Une run déjà commencée garde son ancienne valeur.
+- **Build** : ce que ton armure bloque est écrit à côté de la stat, et « En détail » montre tes bonus de dégâts et ton vol de vie.
+- **Arbre de compétences** : « Fermer » est en haut du panneau, sur ordinateur aussi.
+- **Corrections** : le malus barré de l'Enclume damnée, les fiches des Rogues dans une fenêtre basse, la mise en page de certaines cartes.
 
 Ta sauvegarde, tes déblocages et ta run en cours sont gardés. L'équilibrage bouge encore : tes retours sont les bienvenus.
 
