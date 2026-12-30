@@ -8,9 +8,9 @@ Un auto-battler roguelike qui se joue dans le navigateur, entièrement à la sou
 
 ### ▶ [Jouer dans le navigateur](https://marwanetoury.github.io/rogue-exiles-public/)
 
-Version en ligne : 0.1.0-beta.54 (pre-release). Rien à installer. Le jeu se joue mieux dans Chrome, Edge ou Firefox, sur ordinateur en plein écran (F11), ou sur téléphone tenu à l’horizontale. Sur téléphone, tu peux aussi l’installer comme une appli (Paramètres, ligne « Application »). Ta sauvegarde reste dans ton navigateur ; connecte-toi avec Discord (Paramètres, depuis le Repaire) pour la garder aussi sur ton compte et la retrouver sur un autre appareil.
+Version en ligne : 0.1.0-beta.55 (pre-release). Rien à installer. Le jeu se joue mieux dans Chrome, Edge ou Firefox, sur ordinateur en plein écran (F11), ou sur téléphone tenu à l’horizontale. Sur téléphone, tu peux aussi l’installer comme une appli (Paramètres, ligne « Application »). Ta sauvegarde reste dans ton navigateur ; connecte-toi avec Discord (Paramètres, depuis le Repaire) pour la garder aussi sur ton compte et la retrouver sur un autre appareil.
 
-**Hors ligne :** télécharge `RogueExiles-0.1.0-beta.54.zip` dans la [release](https://github.com/MarwaneToury/rogue-exiles-public/releases/tag/v0.1.0-beta.54), extrais tout le dossier, puis double-clique sur `Jouer.bat` (Windows). Le fichier `LISEZMOI.txt` de l'archive explique comment faire sur Mac et Linux. Cette version a sa propre sauvegarde, distincte de celle du jeu en ligne.
+**Hors ligne :** télécharge `RogueExiles-0.1.0-beta.55.zip` dans la [release](https://github.com/MarwaneToury/rogue-exiles-public/releases/tag/v0.1.0-beta.55), extrais tout le dossier, puis double-clique sur `Jouer.bat` (Windows). Le fichier `LISEZMOI.txt` de l'archive explique comment faire sur Mac et Linux. Cette version a sa propre sauvegarde, distincte de celle du jeu en ligne.
 
 ## Donner ton avis
 
@@ -20,22 +20,21 @@ Après quelques runs, envoie tes impressions dans un message : ce qui t'a plu, c
 
 ## Notes de version
 
-### 0.1.0-beta.54 (pre-release)
+### 0.1.0-beta.55 (pre-release)
 
-Des cartes repensées, six Rencontres et un Cran plus rare.
+Un arbre différent à chaque run, trois arbres redessinés et une difficulté refaite de bout en bout.
 
-- **Cartes repensées** : chaque étage a désormais un nombre réglé de Planques, de Receleurs, de Rencontres et d'Élites. Tous les chemins ne croisent plus un Receleur : à toi de choisir ta route.
-- **Plus d'Élites à haute corruption**, et deux peuvent maintenant se suivre.
-- **Premier étage allégé** : beaucoup moins de Rencontres et de Receleurs, puisqu'on y arrive sans trésor. Les étages 1 et 2 ont une rangée de moins.
-- **Six nouvelles Rencontres** : le joaillier, le vieux casseur, la cloche d'alarme, la greffe, la cage du dompteur et la patrouille.
-- **Rencontres retouchées** : le prisonnier, le champignon luminescent, le joueur de dés, la bibliothèque inondée et « le type louche » ont de nouvelles options, dont certaines réservées au porteur d'une relique.
-- **Cran plus rare** : moins de Cran au départ à chaque niveau de corruption, et il coûte plus cher de relancer une offre ou de payer un trésor qu'on n'a pas.
-- **Charisme de départ** réduit pour tous les Rogues.
-- **Apothicaire et Écorcheur** : plusieurs Passifs refaits ou renforcés, et quelques places échangées dans l'arbre de l'Apothicaire.
-- **Marée rouge** a son animation et son bruitage.
-- **Objets** : les malus de vitesse et d'attaque s'écrivent comme les bonus, et les stats sont toujours listées dans le même ordre.
-- **Confort** : un cadenas doré sur ce qui ne se clique pas ; l'arbre s'ouvre tout seul au départ quand on a des points à placer ; les fenêtres du départ s'ouvrent une à une.
+- **Un arbre tiré à chaque run** : 32 nouveaux Passifs pour l'Insaisissable, l'Apothicaire et l'Écorcheur, soit 64 par Rogue. Chaque run en tire 32 : tu ne joueras plus deux fois le même arbre. Tu peux le regarder avant de choisir ta première Technique.
+- **Trois arbres redessinés** : une constellation pour l'Insaisissable, une molécule de bocaux pour l'Apothicaire, un vautour pour l'Écorcheur.
+- **L'hallali**, une nouvelle façon de jouer l'Écorcheur : des effets qui se déclenchent quand l'ennemi passe sous 75, 50 et 25 % de ses PV.
+- **Difficulté refaite** : la force des monstres et des boss est réglée étage par étage et niveau par niveau. Les hautes corruptions restent dangereuses jusqu'au bout de la run.
+- **Équilibrage** : beaucoup de Passifs, de Techniques, de reliques et de panoplies ajustés, pour que les trois Rogues se valent mieux.
+- **Reliques maudites** revues, dont le Fouet du flagellant.
+- **Masque sans visage** : Coup dans le dos frappe à nouveau chaque fois que tu deviens Furtif, avec sa propre animation.
+- **Maurice** a une nouvelle ruse : il se dérobe dans sa fumée pendant le combat.
+- **Moins de défaites injustes** : le Billot du Bourreau, la Mère-Rats hors de son étage et la Loi de l'ombre ne tuent plus presque à coup sûr.
+- **Corruption 5** : les Passifs corrompus de l'arbre sont retirés pour l'instant. La Rencontre « La greffe » en donne toujours un.
 
-Les nouveautés ne sont pas encore équilibrées. Ta sauvegarde, tes déblocages et ta run en cours sont gardés.
+L'équilibrage a été mesuré sur des parties simulées : tes impressions comptent plus que jamais. Ta sauvegarde et tes déblocages sont gardés, et une run en cours se termine avec son ancien arbre.
 
 Les notes des versions précédentes sont sur la page des [releases](https://github.com/MarwaneToury/rogue-exiles-public/releases).
