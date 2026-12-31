@@ -1,40 +1,34 @@
 # Rogue Exiles
 
-Un auto-battler roguelike qui se joue dans le navigateur, entièrement à la souris. Tu incarnes un des trois Rogues (un quatrième est en préparation) et tu pilles un donjon de dix étages au fil de combats automatiques en 1 contre 1. Tu choisis ton chemin, tes compétences, tes objets et tes reliques, puis tu décides : ressortir vivant avec le butin, ou descendre plus bas.
+An auto-battler roguelike you play in your browser, with the mouse only. Pick one of three Rogues (a fourth is on the way) and loot a ten-floor dungeon through automatic one-on-one fights. You choose your path, your skills, your items and your relics. The fighting is up to them.
 
-## Jouer
+## Play
 
-> ⚠️ **Pre-release : version de test.** Le jeu n'est pas terminé. Il reste des bugs, l'équilibrage n'est pas fixé, et une version suivante pourra effacer ta sauvegarde.
+> ⚠️ **Pre-release: test version.** The game is not finished. There are still bugs, the balance is not final, and a later version may wipe your save.
 
-### ▶ [Jouer dans le navigateur](https://marwanetoury.github.io/rogue-exiles-public/)
+### ▶ [Play in your browser](https://marwanetoury.github.io/rogue-exiles-public/)
 
-Version en ligne : 0.1.0-beta.55 (pre-release). Rien à installer. Le jeu se joue mieux dans Chrome, Edge ou Firefox, sur ordinateur en plein écran (F11), ou sur téléphone tenu à l’horizontale. Sur téléphone, tu peux aussi l’installer comme une appli (Paramètres, ligne « Application »). Ta sauvegarde reste dans ton navigateur ; connecte-toi avec Discord (Paramètres, depuis le Repaire) pour la garder aussi sur ton compte et la retrouver sur un autre appareil.
+Online version: 0.1.0-beta.55 (pre-release). Nothing to install. The game plays best in Chrome, Edge or Firefox, on a computer in full screen (F11) or on a phone held sideways. On a phone you can also install it as an app (Settings, "App" line). Your save stays in your browser; sign in with Discord (Settings, from the Den) to keep it on your account too and find it on another device. The game is available in English and in French.
 
-**Hors ligne :** télécharge `RogueExiles-0.1.0-beta.55.zip` dans la [release](https://github.com/MarwaneToury/rogue-exiles-public/releases/tag/v0.1.0-beta.55), extrais tout le dossier, puis double-clique sur `Jouer.bat` (Windows). Le fichier `LISEZMOI.txt` de l'archive explique comment faire sur Mac et Linux. Cette version a sa propre sauvegarde, distincte de celle du jeu en ligne.
+**Anonymous statistics:** the game records each run started, finished or abandoned (Rogue, corruption level, floor reached, final build) to help tune the beta. No personal data: a random identifier per browser, and your Discord name only if you are signed in.
 
-## Donner ton avis
-
-Après quelques runs, envoie tes impressions dans un message : ce qui t'a plu, ce qui t'a gêné, les bugs rencontrés.
-
-**Statistiques anonymes :** le jeu note chaque partie lancée, finie ou abandonnée (Rogue, corruption, étage atteint, build de fin de run), pour m'aider à régler la bêta. Aucune donnée personnelle : un identifiant tiré au hasard par navigateur, et ton pseudo Discord seulement si tu es connecté.
-
-## Notes de version
+## Release notes
 
 ### 0.1.0-beta.55 (pre-release)
 
-Un arbre différent à chaque run, trois arbres redessinés et une difficulté refaite de bout en bout.
+A different tree every run, three redrawn trees and a difficulty rebuilt from top to bottom.
 
-- **Un arbre tiré à chaque run** : 32 nouveaux Passifs pour l'Insaisissable, l'Apothicaire et l'Écorcheur, soit 64 par Rogue. Chaque run en tire 32 : tu ne joueras plus deux fois le même arbre. Tu peux le regarder avant de choisir ta première Technique.
-- **Trois arbres redessinés** : une constellation pour l'Insaisissable, une molécule de bocaux pour l'Apothicaire, un vautour pour l'Écorcheur.
-- **L'hallali**, une nouvelle façon de jouer l'Écorcheur : des effets qui se déclenchent quand l'ennemi passe sous 75, 50 et 25 % de ses PV.
-- **Difficulté refaite** : la force des monstres et des boss est réglée étage par étage et niveau par niveau. Les hautes corruptions restent dangereuses jusqu'au bout de la run.
-- **Équilibrage** : beaucoup de Passifs, de Techniques, de reliques et de panoplies ajustés, pour que les trois Rogues se valent mieux.
-- **Reliques maudites** revues, dont le Fouet du flagellant.
-- **Masque sans visage** : Coup dans le dos frappe à nouveau chaque fois que tu deviens Furtif, avec sa propre animation.
-- **Maurice** a une nouvelle ruse : il se dérobe dans sa fumée pendant le combat.
-- **Moins de défaites injustes** : le Billot du Bourreau, la Mère-Rats hors de son étage et la Loi de l'ombre ne tuent plus presque à coup sûr.
-- **Corruption 5** : les Passifs corrompus de l'arbre sont retirés pour l'instant. La Rencontre « La greffe » en donne toujours un.
+- **A tree drawn for every run**: 32 new Traits each for the Elusive, the Apothecary and the Flayer, 64 per Rogue. Each run draws 32 of them, so you never play the same tree twice. You can look at it before picking your first Skill.
+- **Three redrawn trees**: a constellation for the Elusive, a molecule of jars for the Apothecary, a vulture for the Flayer.
+- **A new way to play the Flayer**: effects that trigger when the enemy drops below 75, 50 and 25% of its HP.
+- **Difficulty rebuilt**: monsters and bosses are tuned floor by floor and level by level. High corruption levels stay dangerous until the end of the run.
+- **Balance**: many Traits, Skills, relics and item sets adjusted so the three Rogues are closer to each other.
+- **Cursed relics** revised, including the Flagellant's Scourge.
+- **Faceless Mask**: Backstab strikes again every time you become Stealthed, with its own animation.
+- **The final boss** has a new trick up his sleeve.
+- **Fewer unfair defeats**: a few boss mechanics and the Law of Shadow no longer kill almost for sure.
+- **Corruption 5**: the corrupted Traits of the tree are removed for now. The Encounter "The Graft" still gives one.
 
-L'équilibrage a été mesuré sur des parties simulées : tes impressions comptent plus que jamais. Ta sauvegarde et tes déblocages sont gardés, et une run en cours se termine avec son ancien arbre.
+Your save and your unlocks are kept, and a run in progress ends with its old tree.
 
-Les notes des versions précédentes sont sur la page des [releases](https://github.com/MarwaneToury/rogue-exiles-public/releases).
+Earlier release notes are on the [releases](https://github.com/MarwaneToury/rogue-exiles-public/releases) page.
